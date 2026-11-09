@@ -1,6 +1,215 @@
 {
-  "last_updated": "2026-11-02",
+  "last_updated": "2026-11-09",
   "items": [
+    {
+      "id": "734ad7267648",
+      "title": "Complaint about TDRA",
+      "summary": "",
+      "url": "https://tdra.gov.ae/en/Services/complaint-about-tdra",
+      "published": "2026-11-09",
+      "source": "TDRA-UAE",
+      "source_url": "https://tdra.gov.ae",
+      "categories": [
+        "cybersecurity",
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "mena"
+      ],
+      "ai_summary": "Complaint about TDRA - insufficient information to assess compliance impact.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "8c6f35929c79",
+      "title": "Australian Prudential Regulation Authority (APRA) - click to go to the home page",
+      "summary": "",
+      "url": "https://www.apra.gov.au/",
+      "published": "2026-11-09",
+      "source": "APRA-AU",
+      "source_url": "https://www.apra.gov.au",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "australia"
+      ],
+      "ai_summary": "APRA homepage - no specific compliance news or regulatory action disclosed.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "c5a97fe599d3",
+      "title": "Cybersécurité des collectivités territoriales : la CNIL prononce dix sanctions",
+      "summary": "En novembre 2026, la CNIL a prononcé dix sanctions simplifiées à l’encontre de collectivités territoriales et d’un établissement public, pour des manquements relatifs à la cybersécurité.",
+      "url": "https://www.cnil.fr/fr/sanctions-cybersecurite-collectivites-territoriales",
+      "published": "2026-11-09",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "CNIL imposes ten simplified sanctions on territorial authorities for cybersecurity failures in November 2026 - enforcement action.",
+      "regulation_ids": [
+        "GDPR"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "a0a82d5333fd",
+      "title": "EBA E-mail alert 6 November, 2026",
+      "summary": "EBA E-mail alert 6 November, 2026 Date 06/11/2026 Anonymous (not verified) Fri, 11/06/2026 - 17:00 News &amp; Press The EBA outlines next steps on supervisory reporting simplification and extends implementation timelines following consultation feedback on the ITS Final Q&amp;As 2…",
+      "url": "https://www.eba.europa.eu/node/20167",
+      "published": "2026-11-06",
+      "source": "EBA",
+      "source_url": "https://www.eba.europa.eu",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "EBA extends supervisory reporting simplification timelines following consultation feedback on Q&A implementation.",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "b11c59359777",
+      "title": "Recherches internes : quelles sont les obligations pour les professionnels de santé ?",
+      "summary": "Votre établissement emploie des professionnels de santé qui mènent des recherches internes&amp;nbsp;? La CNIL rappelle les règles.",
+      "url": "https://www.cnil.fr/fr/recherches-internes-sante-quelles-obligations",
+      "published": "2026-11-06",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "CNIL clarifies internal research obligations for healthcare professionals - guidance on data processing compliance.",
+      "regulation_ids": [
+        "GDPR"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "78c334a07f5d",
+      "title": "EBA E-mail alert 5 November, 2026",
+      "summary": "EBA E-mail alert 5 November, 2026 Date 05/11/2026 Anonymous (not verified) Thu, 11/05/2026 - 17:00 News &amp; Press The EBA publishes revised Guidelines on internal governance, delivering greater proportionality and simplification for banks",
+      "url": "https://www.eba.europa.eu/node/20162",
+      "published": "2026-11-05",
+      "source": "EBA",
+      "source_url": "https://www.eba.europa.eu",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "EBA publishes revised Guidelines on internal governance with greater proportionality and simplification for banks.",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "f3298b7ed26f",
+      "title": "Ordre du jour de la séance plénière du 5 novembre 2026",
+      "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 5 novembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
+      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-5-novembre-2026",
+      "published": "2026-11-05",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "CNIL plenary session agenda - routine administrative meeting notice without compliance impact.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "b04c239b5b6c",
+      "title": "Rejeu de session : ces outils qui enregistrent votre activité en ligne",
+      "summary": "Lorsque vous naviguez sur Internet ou que vous utilisez une application sur votre téléphone, vos actions peuvent être enregistrées par ce que l’on appelle des outils de rejeu de session. À quoi servent-ils et quels sont vos droits&amp;nbsp;?",
+      "url": "https://www.cnil.fr/fr/rejeu-de-session-vos-droits",
+      "published": "2026-11-05",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "CNIL explains session replay tools and user rights - consumer awareness on online tracking practices.",
+      "regulation_ids": [
+        "GDPR"
+      ],
+      "priority": "low"
+    },
+    {
+      "id": "7f216d22de13",
+      "title": "Outils de rejeu de session : la CNIL publie sa recommandation pour guider les acteurs",
+      "summary": "La CNIL publie une recommandation relative aux outils de rejeu de session permettant le suivi et l'analyse du comportement en ligne des utilisateurs. L’objectif est d’aider les acteurs qui conçoivent ces outils et ceux qui les utilisent dans leur mise en conformité.",
+      "url": "https://www.cnil.fr/fr/rejeu-de-session-recommandation",
+      "published": "2026-11-05",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "CNIL publishes recommendation on session replay tools for compliance guidance to organizations.",
+      "regulation_ids": [
+        "GDPR"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "e81c43d32cfb",
+      "title": "Privacy for Kids : le CEPD lance une plateforme dédiée à la vie privée des enfants",
+      "summary": "Le Comité européen de la protection des données (CEPD), en lien avec différentes autorités de protection de données, dont la CNIL, lance sa plateforme Privacy for kids dédiée à l’éducation au numérique.",
+      "url": "https://www.cnil.fr/fr/cepd-privacy-for-kids",
+      "published": "2026-11-04",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "EDPB launches Privacy for Kids platform for digital privacy education - educational initiative.",
+      "regulation_ids": [
+        "GDPR"
+      ],
+      "priority": "low"
+    },
+    {
+      "id": "aa724a9a8e5d",
+      "title": "Artificial intelligence and cyber intrusion",
+      "summary": "An NCSC assessment that examines current AI-enabled threat trends and projections of the threat landscape to 2028.",
+      "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
+      "published": "2026-11-03",
+      "source": "NCSC",
+      "source_url": "https://www.ncsc.gov.uk",
+      "categories": [
+        "cybersecurity"
+      ],
+      "jurisdictions": [
+        "uk"
+      ],
+      "ai_summary": "NCSC assessment on AI-enabled cyber threats through 2028 - threat analysis research.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
     {
       "id": "0384185b75b3",
       "title": "Demands for disguised remuneration scheme loan repayments",
@@ -1295,206 +1504,6 @@
       "ai_summary": "EBA 2027 Work Programme published; upcoming regulatory priorities announced.",
       "regulation_ids": [],
       "priority": "low"
-    },
-    {
-      "id": "212a70c506d2",
-      "title": "Évènement air 2026 : Convaincre ou manipuler ? L'éthique du numérique à l'épreuve des urnes, le 16 novembre à la CNIL",
-      "summary": "Protection des droits des électeurs, ingérences étrangères… lundi 16&amp;nbsp;novembre 2026, à partir de 14&amp;nbsp;h, la CNIL vous invite à son événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences. Les inscriptions sont ouvertes.",
-      "url": "https://www.cnil.fr/fr/air2026",
-      "published": "2026-09-28",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "719c68542680",
-      "title": "EBA E-mail alert 25 September, 2026",
-      "summary": "EBA E-mail alert 25 September, 2026 Date 25/09/2026 Anonymous (not verified) Fri, 09/25/2026 - 17:00 News &amp; Press The EBA consults on revised technical standards for joint decisions on institution-specific capital and liquidity requirements EU/EEA banks display strength amid …",
-      "url": "https://www.eba.europa.eu/node/20044",
-      "published": "2026-09-25",
-      "source": "EBA",
-      "source_url": "https://www.eba.europa.eu",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "843a74f95f3f",
-      "title": "EBA E-mail alert 24 September, 2026",
-      "summary": "EBA E-mail alert 24 September, 2026 Date 24/09/2026 Anonymous (not verified) Thu, 09/24/2026 - 17:00 News &amp; Press The EBA identifies priorities for the review of MiCA",
-      "url": "https://www.eba.europa.eu/node/20032",
-      "published": "2026-09-24",
-      "source": "EBA",
-      "source_url": "https://www.eba.europa.eu",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "5cd24e846dcd",
-      "title": "Ordre du jour de la séance plénière du 24 septembre 2026",
-      "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 24 septembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
-      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-24-septembre-2026",
-      "published": "2026-09-24",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "fc162e9b6fcd",
-      "title": "Clôture de l’injonction prononcée à l’encontre de la société SOLOCAL MARKETING SERVICES",
-      "summary": "Par délibération du 17 septembre 2026, la CNIL a clôturé l’injonction prononcée le 15&amp;nbsp;mai 2025 à l’encontre de la société SOLOCAL MARKETING SERVICES.",
-      "url": "https://www.cnil.fr/fr/cloture-injonction-solocal-marketing-services",
-      "published": "2026-09-24",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "23eccfb4303c",
-      "title": "The Irish Data Protection Commission fines Google 403 000 000 EUR following Inquiry into Google’s processing of location data",
-      "summary": "Background information Date of final decision: 21 September 2026 National case Legal Reference(s): Article 5 (Principles relating to processing of personal data), Article 6 (Lawfulness of processing), Article 12 (Transparent information, communication and modalities for the exerc…",
-      "url": "https://www.edpb.europa.eu/news/the-irish-data-protection-commission-fines-google-403-000-000-eur-following-inquiry_en",
-      "published": "2026-09-23",
-      "source": "EDPB",
-      "source_url": "https://www.edpb.europa.eu",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "bcc26195f279",
-      "title": "EBA E-mail alert 23 September, 2026",
-      "summary": "EBA E-mail alert 23 September, 2026 Date 23/09/2026 Anonymous (not verified) Wed, 09/23/2026 - 17:00 News &amp; Press ESAs call for vigilance over external dependencies, cyber threats and private credit risks",
-      "url": "https://www.eba.europa.eu/node/20027",
-      "published": "2026-09-23",
-      "source": "EBA",
-      "source_url": "https://www.eba.europa.eu",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "9ee9f2ee62b6",
-      "title": "Amendes RGPD et interaction avec le règlement sur les services numériques : retour sur la plénière du CEPD du 17 septembre 2026",
-      "summary": "Le 17 septembre 2026, le CEPD a adopté des lignes directrices sur le pouvoir des autorités de protection des données d’infliger des amendes administratives et la version finale de ses lignes directrices sur l'interaction entre le règlement sur les services numériques (DSA) et le …",
-      "url": "https://www.cnil.fr/fr/pleniere-cepd-amendes-reglement-services-numeriques",
-      "published": "2026-09-23",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "0eca15668755",
-      "title": "The Spanish DPA fines Securitas Direct EUR 100 000 for making the exercise of data subject rights more difficult by directing individuals to a chargeable telephone number",
-      "summary": "Background information Date of final decision: 1 February 2023 National case Controller: SECURITAS DIRECT, S.A. Legal Reference(s): Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject) Decision: Administrative fine,…",
-      "url": "https://www.edpb.europa.eu/news/the-spanish-dpa-fines-securitas-direct-eur-100-000-for-making-the-exercise-of-data-subject_en",
-      "published": "2026-09-22",
-      "source": "EDPB",
-      "source_url": "https://www.edpb.europa.eu",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "Spanish DPA fined Securitas Direct €100,000 for making GDPR data subject rights exercise more difficult through chargeable telephone numbers. Enforcement action effective.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "high"
-    },
-    {
-      "id": "14c9a9ea97de",
-      "title": "The Spanish DPA fined Securitas Direct 100 000 EUR for making the exercise of data subject rights more difficult by directing individuals to a chargeable telephone number",
-      "summary": "Background information Date of final decision: 1 February 2023 National case Controller: SECURITAS DIRECT, S.A. Legal Reference(s): Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject) Decision: Administrative fine,…",
-      "url": "https://www.edpb.europa.eu/news/the-spanish-dpa-fined-securitas-direct-100-000-eur-for-making-the-exercise-of-data-subject_en",
-      "published": "2026-09-22",
-      "source": "EDPB",
-      "source_url": "https://www.edpb.europa.eu",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "3b0d9426cf75",
-      "title": "AP waarschuwt gebruikers camerabrillen dat filmen van anderen vrijwel altijd verboden is",
-      "summary": "Camerabrillen zijn bezig aan een snelle opmars. Wie daarmee andere mensen filmt of fotografeert, mag die beelden echter niet zomaar gebruiken, delen of publiceren. Ook mensen die toevallig in beeld komen en herkenbaar zijn, hebben recht op bescherming van hun privacy. Omdat veel …",
-      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-waarschuwt-gebruikers-camerabrillen-dat-filmen-van-anderen-vrijwel-altijd-verboden-is",
-      "published": "2026-09-22",
-      "source": "AP-NL",
-      "source_url": "https://autoriteitpersoonsgegevens.nl",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
     }
   ]
 }
