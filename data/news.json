@@ -1,6 +1,209 @@
 {
-  "last_updated": "2026-11-09",
+  "last_updated": "2026-11-16",
   "items": [
+    {
+      "id": "89fc62ffd81a",
+      "title": "FCA proposes greater pension investment flexibility to support long-term value for savers",
+      "summary": "Workplace pension providers could have greater flexibility to invest for the long term under proposals from the FCA, helping them deliver better outcomes for savers while ensuring savers' interests remain protected. The FCA is consulting on excluding certain performance-linked fe…",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-proposes-greater-pension-investment-flexibility-support-long-term-value-savers",
+      "published": "2026-11-16",
+      "source": "FCA",
+      "source_url": "https://www.fca.org.uk",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "uk"
+      ],
+      "ai_summary": "FCA consultation on greater pension investment flexibility and performance-linked fees exclusions. Draft regulatory proposal open for stakeholder feedback.",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "141eb269f406",
+      "title": "Man sentenced over £154m fake takeover bid targeting UK-listed company",
+      "summary": "Christopher Woolcott has today been given a 2-year prison sentence, suspended for 2 years, after staging a £154m fake takeover bid for Touchstone Exploration Inc. He was also ordered to complete 200 hours of unpaid work and to pay costs of £4,627.73.Mr Woolcott built a sizeable s…",
+      "url": "https://www.fca.org.uk/news/press-releases/man-sentenced-over-154m-fake-takeover-bid-targeting-uk-listed-company",
+      "published": "2026-11-16",
+      "source": "FCA",
+      "source_url": "https://www.fca.org.uk",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "uk"
+      ],
+      "ai_summary": "Christopher Woolcott sentenced for £154m fake takeover bid fraud. Enforcement action and criminal sentencing for market abuse.",
+      "regulation_ids": [],
+      "priority": "high"
+    },
+    {
+      "id": "143b60f01f3b",
+      "title": "The not-so-fine print: making consumer contracts fair",
+      "summary": "How many of us read the terms and conditions of a contract before buying a financial product?Contracts hold the detail that shapes everyone's financial life, whether you're taking out a loan, insuring your holiday, or signing up for a crypto wallet.All firms are responsible for m…",
+      "url": "https://www.fca.org.uk/news/blogs/not-so-fine-print-making-consumer-contracts-fair",
+      "published": "2026-11-16",
+      "source": "FCA",
+      "source_url": "https://www.fca.org.uk",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "uk"
+      ],
+      "ai_summary": "FCA guidance on making consumer financial contracts fair and transparent. Regulatory guidance on consumer protection standards.",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "21458410b39b",
+      "title": "FCA acts to protect consumers facing demands for disguised remuneration scheme loan repayments",
+      "summary": "We've intervened and Ethica Resolve Limited (Ethica), an FCA authorised firm that services and collects debt on behalf of creditors, has agreed to restrictions. These follow demands it made for people to repay loans, or purported loans, provided as part of disguised remuneration …",
+      "url": "https://www.fca.org.uk/news/statements/fca-acts-protect-consumers-demands-disguised-remuneration-scheme-loan-repayments",
+      "published": "2026-11-16",
+      "source": "FCA",
+      "source_url": "https://www.fca.org.uk",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "uk"
+      ],
+      "ai_summary": "FCA restricts Ethica Resolve Limited over disguised remuneration scheme loan repayment demands. Enforcement action limiting firm's collection activities.",
+      "regulation_ids": [],
+      "priority": "high"
+    },
+    {
+      "id": "2048b2cc2879",
+      "title": "Looking back to move forward: why reviewing our rules matters",
+      "summary": "Markets evolve. Consumer behaviour changes. Technology creates new opportunities and risks. Rules that were appropriate when they were introduced may need to be updated, simplified or, in some cases, removed altogether.That is why the FCA regularly reviews its rules.",
+      "url": "https://www.fca.org.uk/news/blogs/looking-back-move-forward-why-reviewing-our-rules-matters",
+      "published": "2026-11-16",
+      "source": "FCA",
+      "source_url": "https://www.fca.org.uk",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "uk"
+      ],
+      "ai_summary": "FCA explains importance of regular rules review to adapt to market changes and technology. General regulatory principles update without specific new requirements.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "6b2b14f19198",
+      "title": "EBA E-mail alert 13 November, 2026",
+      "summary": "EBA E-mail alert 13 November, 2026 Date 13/11/2026 Anonymous (not verified) Fri, 11/13/2026 - 17:00 News &amp; Press ​The EBA supports the NGFS Declaration on the macro-financial dimension of the energy transition on the occasion of COP31 Final Q&amp;As 2026_7914 Direct/indirect …",
+      "url": "https://www.eba.europa.eu/node/20193",
+      "published": "2026-11-13",
+      "source": "EBA",
+      "source_url": "https://www.eba.europa.eu",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "EBA supports NGFS declaration on energy transition macro-financial dimensions and publishes final Q&As. Guidance publication on emerging regulatory topics.",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "abaef7f1e542",
+      "title": "Ordre du jour de la séance plénière du 12 novembre 2026",
+      "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 12 novembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
+      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-12-novembre-2026",
+      "published": "2026-11-12",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "CNIL plenary session agenda announcement from November 2026. Administrative meeting notice with no specific compliance directive.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "7e795b6888f4",
+      "title": "Actualité du CEPD : adéquation de la Corée du Sud, versions finales des BCR-ST, et action coordonnée sur le recrutement via IA",
+      "summary": "Le 10 novembre 2026, le Comité européen de la protection des données (CEPD) a adopté une déclaration sur l’adéquation de la Corée du Sud en matière de protection des données, ses recommandations finales sur les règles d’entreprises contraignantes et le thème de la sixième action …",
+      "url": "https://www.cnil.fr/fr/actualite-du-cepd-adequation-de-la-coree-du-sud-versions-finales-des-bcr-st-et-action-coordonnee-sur",
+      "published": "2026-11-12",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "EDPB adopts decision on South Korea adequacy, finalizes BCR recommendations, and launches sixth coordinated action on AI recruitment. Major GDPR adequacy decision and AI enforcement guidance.",
+      "regulation_ids": [
+        "GDPR",
+        "AI_ACT"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "a46c26851925",
+      "title": "AP: Vooruitgang Belastingdienst gaat langzaam",
+      "summary": "De Belastingdienst houdt zich op veel belangrijke terreinen nog niet aan de privacywetgeving. De verbetering gaat ook te langzaam. Tegelijkertijd werpt het geïntensiveerde toezicht van de Autoriteit Persoonsgegevens (AP) vruchten af: de Belastingdienst is zichtbaar bezig de probl…",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-vooruitgang-belastingdienst-gaat-langzaam",
+      "published": "2026-11-11",
+      "source": "AP-NL",
+      "source_url": "https://autoriteitpersoonsgegevens.nl",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "Dutch AP reports Belastingdienst (Tax Service) continues non-compliance with privacy legislation despite intensified oversight. Enforcement action and ongoing compliance monitoring.",
+      "regulation_ids": [
+        "GDPR"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "3f5f3c0d2650",
+      "title": "La CNIL sera présente au Salon des maires et des collectivités locales 2026",
+      "summary": "Du 24 au 26 novembre 2026, la CNIL sera présente au Salon des maires et des collectivités locales pour échanger avec les élus et agents territoriaux et répondre à leurs questions.",
+      "url": "https://www.cnil.fr/fr/salon-maires-collectivites-2026",
+      "published": "2026-11-10",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "CNIL participation in municipal officials conference for public outreach. Awareness and engagement activity with no binding compliance requirement.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "536dbe532330",
+      "title": "EBA E-mail alert 9 November, 2026",
+      "summary": "EBA E-mail alert 9 November, 2026 Date 09/11/2026 Anonymous (not verified) Mon, 11/09/2026 - 17:00 News &amp; Press The EBA publishes consumer factsheet on white-labelled financial products and services The EBA streamlines the 2027 EU-wide stress test with more than 55% reduction…",
+      "url": "https://www.eba.europa.eu/node/20174",
+      "published": "2026-11-09",
+      "source": "EBA",
+      "source_url": "https://www.eba.europa.eu",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "EBA publishes consumer factsheet on white-labelled financial products and streamlines 2027 EU-wide stress test. Regulatory guidance and procedural updates for financial institutions.",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
     {
       "id": "734ad7267648",
       "title": "Complaint about TDRA",
@@ -1296,212 +1499,6 @@
         "eu"
       ],
       "ai_summary": "CNIL plenary session agenda for October 8, 2026. Administrative meeting notice with no specific enforcement actions disclosed.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "29793269a005",
-      "title": "Clôture de l’injonction prononcée à l’encontre de FRANCE TRAVAIL",
-      "summary": "Par délibération du 23 septembre 2026, la CNIL a clos l’injonction prononcée le 22&amp;nbsp;janvier 2026 à l’encontre de FRANCE TRAVAIL, sans liquider l’astreinte prévue compte tenu de sa mise en conformité.",
-      "url": "https://www.cnil.fr/fr/cloture-injonction-france-travail",
-      "published": "2026-10-08",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "CNIL closed injunction against FRANCE TRAVAIL after achieving compliance in September 2026. Closure of enforcement action without penalties.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "medium"
-    },
-    {
-      "id": "df8b105aa4ae",
-      "title": "PAIA annual Report",
-      "summary": "",
-      "url": "https://inforegulator.org.za/paia-annual-report/",
-      "published": "2026-10-05",
-      "source": "InfoReg-ZA",
-      "source_url": "https://inforegulator.org.za",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "africa"
-      ],
-      "ai_summary": "PAIA annual report publication; general informational update on access to information compliance activities.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "22edc1593ea4",
-      "title": "Enforcement Notices",
-      "summary": "",
-      "url": "https://inforegulator.org.za/enforcement-notices/",
-      "published": "2026-10-05",
-      "source": "InfoReg-ZA",
-      "source_url": "https://inforegulator.org.za",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "africa"
-      ],
-      "ai_summary": "Enforcement notices issued; indicates active regulatory action on data protection violations.",
-      "regulation_ids": [],
-      "priority": "high"
-    },
-    {
-      "id": "85922f911edf",
-      "title": "Rules of Procedures",
-      "summary": "",
-      "url": "https://inforegulator.org.za/rules-of-procedures/",
-      "published": "2026-10-05",
-      "source": "InfoReg-ZA",
-      "source_url": "https://inforegulator.org.za",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "africa"
-      ],
-      "ai_summary": "Rules of procedures update; procedural guidance for regulatory compliance processes.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "89e59c24e3e6",
-      "title": "40th International Conference of Data Protection and Privacy Commissioners ( ICDPPC) in Brussels from 22-25 October 2018",
-      "summary": "",
-      "url": "https://inforegulator.org.za/2020/07/10/40th-international-conference-of-data-protection-and-privacy-commissioners/",
-      "published": "2026-10-05",
-      "source": "InfoReg-ZA",
-      "source_url": "https://inforegulator.org.za",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "africa"
-      ],
-      "ai_summary": "International data protection conference scheduled for October 2018; networking and guidance sharing event.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "f408cee721b5",
-      "title": "Wetsvoorstel kredietregistratie gaat goede kant op, maar nog aanpassingen nodig",
-      "summary": "Op aandringen van de Autoriteit Persoonsgegevens (AP) werkt het kabinet aan privacy-vriendelijkere regels voor de kredietregistratie in Nederland. Die moeten zorgen voor een betere bescherming van persoonsgegevens bij het afsluiten van bijvoorbeeld een banklening of een telefoona…",
-      "url": "https://autoriteitpersoonsgegevens.nl/actueel/wetsvoorstel-kredietregistratie-gaat-goede-kant-op-maar-nog-aanpassingen-nodig",
-      "published": "2026-10-05",
-      "source": "AP-NL",
-      "source_url": "https://autoriteitpersoonsgegevens.nl",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "Dutch AP-NL pushes for privacy-friendly credit registration amendments to protect personal data in lending.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "medium"
-    },
-    {
-      "id": "9a86e87ce872",
-      "title": "EBA E-mail alert 2 October, 2026",
-      "summary": "EBA E-mail alert 2 October, 2026 Date 02/10/2026 Anonymous (not verified) Fri, 10/02/2026 - 17:00 Final Q&amp;As 2026_7779 Scope of Article 6 lit. c RTS",
-      "url": "https://www.eba.europa.eu/node/20066",
-      "published": "2026-10-02",
-      "source": "EBA",
-      "source_url": "https://www.eba.europa.eu",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "EBA Q&A alert on Article 6 RTS scope; technical regulatory clarification published.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "b5f078e5d21a",
-      "title": "Violations de données personnelles : dans quels cas peut-on être indemnisé ?",
-      "summary": "Une fuite ou un vol de données peut causer un préjudice pour les personnes concernées. Si l’incident résulte d’un manquement au RGPD, elles peuvent, sous certaines conditions, demander une indemnisation. C’est au juge, et non à la CNIL, de l’accorder.",
-      "url": "https://www.cnil.fr/fr/violations-de-donnees-personnelles-cas-indemnite",
-      "published": "2026-10-02",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "CNIL guidance on compensation rights following data breaches under GDPR; clarifies judicial remedies available.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "medium"
-    },
-    {
-      "id": "32b1953d5cd3",
-      "title": "Ordre du jour de la séance plénière du 1er octobre 2026",
-      "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 1er octobre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
-      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-1er-octobre-2026",
-      "published": "2026-10-01",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "CNIL plenary session agenda for October 1, 2026; routine regulatory meeting notice.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "71833b327969",
-      "title": "Cybermois 2026 : la CNIL et Cybermalveillance.gouv.fr publient une nouvelle ressource pour adopter les bons réflexes face à une violation de données",
-      "summary": "À l’occasion du Mois européen de la cybersécurité, Cybermois en France, la CNIL et Cybermalveillance.gouv.fr s’associent autour d’un nouveau support pratique pour aider les particuliers à réagir en cas de violation de données personnelles et à adopter les bons réflexes pour limit…",
-      "url": "https://www.cnil.fr/fr/cybermois-2026",
-      "published": "2026-10-01",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "CNIL and Cybermalveillance.gouv.fr publish data breach response guidance during Cybersecurity Month 2026.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "medium"
-    },
-    {
-      "id": "837b3279bba5",
-      "title": "EBA E-mail alert 30 September, 2026",
-      "summary": "EBA E-mail alert 30 September, 2026 Date 30/09/2026 Anonymous (not verified) Wed, 09/30/2026 - 17:00 News &amp; Press ​The EBA publishes its 2027 Work Programme",
-      "url": "https://www.eba.europa.eu/node/20057",
-      "published": "2026-09-30",
-      "source": "EBA",
-      "source_url": "https://www.eba.europa.eu",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "EBA 2027 Work Programme published; upcoming regulatory priorities announced.",
       "regulation_ids": [],
       "priority": "low"
     }
