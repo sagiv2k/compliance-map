@@ -1,6 +1,402 @@
 {
-  "last_updated": "2026-11-16",
+  "last_updated": "2026-11-23",
   "items": [
+    {
+      "id": "375d50a0c636",
+      "title": "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
+      "summary": "Le ministère de l’Éducation nationale et la CNIL organisent le concours Trophées des classes dont la thématique, pour cette édition 2027, est&amp;nbsp;: «&amp;nbsp;Comment je sécurise mes données personnelles en ligne&amp;nbsp;?&amp;nbsp;».",
+      "url": "https://www.cnil.fr/fr/trophees-des-classes-2027",
+      "published": "2026-11-23",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "0118330c773b",
+      "title": "Découvrez les lauréats du concours Trophées des classes 2026 « Comment je protège ma vie privée en ligne ? »",
+      "summary": "La CNIL et le ministère de l’Éducation nationale dévoilent les classes gagnantes de l’édition 2026 des «&amp;nbsp;Trophées des classes&amp;nbsp;», un concours pour sensibiliser les élèves à leurs droits numériques et à la citoyenneté en ligne.",
+      "url": "https://www.cnil.fr/fr/trophees-des-classes-2026-laureats",
+      "published": "2026-11-23",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "96b364e9c3a9",
+      "title": "EBA E-mail alert 20 November, 2026",
+      "summary": "EBA E-mail alert 20 November, 2026 Date 20/11/2026 Anonymous (not verified) Fri, 11/20/2026 - 17:00 News &amp; Press EU/EEA banks continue to display resilience amid sovereign debt pressures, borrower vulnerabilities and rising cyber threats The EBA publishes updated information …",
+      "url": "https://www.eba.europa.eu/node/20221",
+      "published": "2026-11-20",
+      "source": "EBA",
+      "source_url": "https://www.eba.europa.eu",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "0322eed9ffd6",
+      "title": "IA et éducation : une résolution mondiale pour la protection des données",
+      "summary": "En novembre 2026, l’Assemblée mondiale pour la protection de la vie privée (Global Privacy Assembly) a adopté une résolution sur l’intelligence artificielle dans le secteur de l’éducation. La CNIL revient sur les onze principes clés et les engagements pris.",
+      "url": "https://www.cnil.fr/fr/gpa-ia-education",
+      "published": "2026-11-20",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "d870493d91df",
+      "title": "48e Assemblée mondiale pour la protection de la vie privée (GPA)",
+      "summary": "L’Assemblée mondiale pour la protection de la vie privée (ou Global Privacy Assembly), qui rassemble plus de 130 autorités de protection des données de plus de 80 pays, a adopté cinq résolutions dont deux sur l’Intelligence artificielle lors de sa réunion annuelle de novembre 202…",
+      "url": "https://www.cnil.fr/fr/48e-gpa",
+      "published": "2026-11-20",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "f741d82c25bd",
+      "title": "Pixels de suivi dans les courriels : la CNIL sollicite un premier retour d’expérience sur sa recommandation",
+      "summary": "Le 14 avril 2026, la CNIL a publié sa recommandation sur les pixels de suivi dans les courriels. Elle invite désormais les acteurs concernés, expéditeurs de messages et fournisseurs de solutions, à effectuer un retour d’expérience jusqu’au 3 décembre 2026.",
+      "url": "https://www.cnil.fr/fr/recommandation-pixels-retour-dexperience",
+      "published": "2026-11-20",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "6bd1cd41bb9f",
+      "title": "Norwegian DPA fines private individual for credit check and publication of personal data without a lawful basis",
+      "summary": "Background information Date of final decision: 16/10/2026 National case Controller: Private individual Legal References: Article 6(1) (Lawfulness of processing) Decision: Administrative fine Key words: Legal basis, Fines, GDPR enforcement, Basic principles Summary of the Decision…",
+      "url": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-private-individual-for-credit-check-and-publication-of-personal-data_en",
+      "published": "2026-11-19",
+      "source": "EDPB",
+      "source_url": "https://www.edpb.europa.eu",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "2ac3cb93dbae",
+      "title": "EDPB and DPAs from countries and organisation with EU adequacy decision take stock of progress and set 2027 priorities",
+      "summary": "Brussels, 19 November - The EDPB met on 17 November with Commissioners and representatives of the Data Protection Authorities (DPAs) from the countries and the international organisation with an EU adequacy decision. This gathering marked the third of its kind, following the firs…",
+      "url": "https://www.edpb.europa.eu/news/edpb-and-dpas-from-countries-and-organisation-with-eu-adequacy-decision-take-stock-of-progress_en",
+      "published": "2026-11-19",
+      "source": "EDPB",
+      "source_url": "https://www.edpb.europa.eu",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "40bd1a2e7292",
+      "title": "The Norwegian Data Protection Authority fines Social Garden AS for publishing personal data without a lawful basis",
+      "summary": "Background information Date of final decision: 13/11/2026 Cross-border case One-Stop-Shop Procedure: the decision was taken by national supervisory authorities following the One-Stop-Shop cooperation procedure (OSS) If cross-border, LSA: Norway and CSAs: Sweden, Denmark Controlle…",
+      "url": "https://www.edpb.europa.eu/news/the-norwegian-data-protection-authority-fines-social-garden-as-for-publishing-personal-data_en",
+      "published": "2026-11-19",
+      "source": "EDPB",
+      "source_url": "https://www.edpb.europa.eu",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "e61f3f13572c",
+      "title": "EDPB publiceert definitieve guidelines over gerechtvaardigd belang",
+      "summary": "De European Data Protection Board (EDPB) heeft definitieve guidelines aangenomen over het verwerken van persoonsgegevens op grond van een gerechtvaardigd belang. Hierin kunnen organisaties lezen wanneer en hoe ze deze grondslag uit de Algemene verordening gegevensbescherming (AVG…",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/edpb-publiceert-definitieve-guidelines-over-gerechtvaardigd-belang",
+      "published": "2026-11-19",
+      "source": "AP-NL",
+      "source_url": "https://autoriteitpersoonsgegevens.nl",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "4c7acd2e0a35",
+      "title": "AP raadt aankoop AI-camerabrillen af: ernstige risico’s voor gebruikers en omstanders",
+      "summary": "De Autoriteit Persoonsgegevens (AP) raadt consumenten af om een AI-camerabril te kopen voor algemeen gebruik. Uit eigen studie naar zes AI-camerabrillen blijkt dat deze niet alleen de privacy van omstanders in gevaar brengen, maar ook de veiligheid van gebruikers en mensen om hen…",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-raadt-aankoop-ai-camerabrillen-af-ernstige-risicos-voor-gebruikers-en-omstanders",
+      "published": "2026-11-19",
+      "source": "AP-NL",
+      "source_url": "https://autoriteitpersoonsgegevens.nl",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "9d00fb8cd631",
+      "title": "Italian DPA fines a company EUR 25 500 over employee access rights and corporate email accounts",
+      "summary": "Background information Date of final decision: 20/10/2026 National case Controller: Techpartner S.r.l. Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the right…",
+      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-a-company-eur-25-500-over-employee-access-rights-and-corporate-email_en",
+      "published": "2026-11-18",
+      "source": "EDPB",
+      "source_url": "https://www.edpb.europa.eu",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "ff710e2ee32d",
+      "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
+      "summary": "Background information Date of final decision: 13/11/2026 National case Controller: Meta Platforms Ireland Limited Decision: Administrative fine, Compliance order Key words: Fines, Online platforms Summary of the Decision Origin of the case The Italian Data Protection Authority (…",
+      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en",
+      "published": "2026-11-18",
+      "source": "EDPB",
+      "source_url": "https://www.edpb.europa.eu",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "8032bf884a04",
+      "title": "Italian DPA fines radiology centre and IT provider a combined EUR 28 000 for exposing patient health data",
+      "summary": "Background information Date of final decision: 07/10/2026 National case Controller: Centro Radiologico Madonna della Bruna S.r.l. Processor: MedStore Saronno S.r.l. Legal References: Article 5 (Principles relating to processing of personal data), Article 25 (Data protection by de…",
+      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-radiology-centre-and-it-provider-a-combined-eur-28-000-for-exposing-patient_en",
+      "published": "2026-11-18",
+      "source": "EDPB",
+      "source_url": "https://www.edpb.europa.eu",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "4dcdd25ba9e2",
+      "title": "Italian DPA fines Business School EUR 8 000 for unlawful telemarketing and failure to handle data subject request",
+      "summary": "Background information Date of final decision: 23/09/2026 Controller: Business School S.r.l. Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights of the d…",
+      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en",
+      "published": "2026-11-18",
+      "source": "EDPB",
+      "source_url": "https://www.edpb.europa.eu",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "0d7e405ed03c",
+      "title": "EBA E-mail alert 18 November, 2026",
+      "summary": "EBA E-mail alert 18 November, 2026 Date 18/11/2026 Anonymous (not verified) Wed, 11/18/2026 - 17:00 News &amp; Press ​The EBA reports growing market share of third-country bank subsidiaries in the EU and reduced foreign currency mismatches",
+      "url": "https://www.eba.europa.eu/node/20207",
+      "published": "2026-11-18",
+      "source": "EBA",
+      "source_url": "https://www.eba.europa.eu",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "8e9b0aa49de6",
+      "title": "Le Groupe VYV et la CNIL publient « La Voix des jeunesses » : une enquête pour éclairer les usages de l’IA conversationnelle",
+      "summary": "Alors que près d’un jeune sur deux se confie à une IA sur des sujets intimes, avec le livret «&amp;nbsp;La Voix des jeunesses&amp;nbsp;», le Groupe VYV, premier acteur mutualiste de santé et de protection sociale en France, et la CNIL croisent enquête européenne, témoignages, et …",
+      "url": "https://www.cnil.fr/fr/ia-conversationnelle-la-voix-des-jeunesses",
+      "published": "2026-11-18",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "39ea03bd3023",
+      "title": "Conservation des mots de passe clients en clair : la CNIL prononce une sanction de 5 millions d’euros",
+      "summary": "En novembre 2026, la CNIL a infligé une sanction de 5&amp;nbsp;millions d’euros à une société en raison de l’insuffisance des mesures prises pour assurer la sécurité des données de ses clients et d’une durée excessive de conservation des données.",
+      "url": "https://www.cnil.fr/fr/conservation-des-mots-de-passe-sanction-5-millions-deuros",
+      "published": "2026-11-18",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "b00f3125101f",
+      "title": "Cornélie Koguciuk wint AP-scriptieprijs 2026",
+      "summary": "Cornélie Koguciuk (Tilburg University) heeft met haar masterscriptie ‘Sensitive Data, Vulnerable Bodies: Assessing GDPR Protections for Privacy And Autonomy in Reproductive Health Apps’ de tweede editie van de AP-scriptieprijs gewonnen. Dit werd bekendgemaakt tijdens de prijsuitr…",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/cornelie-koguciuk-wint-ap-scriptieprijs-2026",
+      "published": "2026-11-18",
+      "source": "AP-NL",
+      "source_url": "https://autoriteitpersoonsgegevens.nl",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "46cbef70e73b",
+      "title": "Irish Data Protection Commission fines MTCH EUR 11 million following Inquiry into Tinder users’ personal data requests",
+      "summary": "Background information Date of final decision: 13/11/2026 National case Controller: MTCH Technology Services Limited (“MTCH”) Legal References: Article 15 (Right to access by the data subject) Decision: Administrative fine, Compliance order Key words: GDPR enforcement, Technology…",
+      "url": "https://www.edpb.europa.eu/news/irish-data-protection-commission-fines-mtch-eur-11-million-following-inquiry-into-tinder-users_en",
+      "published": "2026-11-17",
+      "source": "EDPB",
+      "source_url": "https://www.edpb.europa.eu",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "c13578e388c2",
+      "title": "La CNIL a prononcé 38 nouvelles sanctions en procédure simplifiée depuis juin 2026",
+      "summary": "Cookies, sécurité des données, prospection commerciale, non-coopération&amp;nbsp;: entre juin et octobre 2026, la CNIL a prononcé 38&amp;nbsp;nouvelles sanctions dans le cadre de la procédure simplifiée, dont 23 ont pour origine des plaintes.",
+      "url": "https://www.cnil.fr/fr/38-sanctions-simplifiees",
+      "published": "2026-11-17",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "b7f85fa13359",
+      "title": "EBA E-mail alert 16 November, 2026",
+      "summary": "EBA E-mail alert 16 November, 2026 Date 16/11/2026 Anonymous (not verified) Mon, 11/16/2026 - 17:00 News &amp; Press EBA supports further progress on the Banking Union, including on deposit insurance",
+      "url": "https://www.eba.europa.eu/node/20197",
+      "published": "2026-11-16",
+      "source": "EBA",
+      "source_url": "https://www.eba.europa.eu",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
     {
       "id": "89fc62ffd81a",
       "title": "FCA proposes greater pension investment flexibility to support long-term value for savers",
@@ -92,6 +488,24 @@
       "priority": "low"
     },
     {
+      "id": "b0061d7d1ddd",
+      "title": "EDPB supports use of other models of contractual clauses for onward transfers of personal data",
+      "summary": "Brussels 13 November – At its latest plenary, the EDPB adopted a statement on the use of other models of contractual clauses for onward transfers of personal data * . The statement welcomes recent updates made by the European Commission on its FAQs on the EU Standard Contractual …",
+      "url": "https://www.edpb.europa.eu/news/edpb-supports-use-of-other-models-of-contractual-clauses-for-onward-transfers-of-personal-data_en",
+      "published": "2026-11-13",
+      "source": "EDPB",
+      "source_url": "https://www.edpb.europa.eu",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
       "id": "6b2b14f19198",
       "title": "EBA E-mail alert 13 November, 2026",
       "summary": "EBA E-mail alert 13 November, 2026 Date 13/11/2026 Anonymous (not verified) Fri, 11/13/2026 - 17:00 News &amp; Press ​The EBA supports the NGFS Declaration on the macro-financial dimension of the energy transition on the occasion of COP31 Final Q&amp;As 2026_7914 Direct/indirect …",
@@ -147,6 +561,24 @@
         "AI_ACT"
       ],
       "priority": "high"
+    },
+    {
+      "id": "9e0389fd5d62",
+      "title": "EDPB adopts statement on review of the Republic of Korea adequacy, processor BCR recommendations, and selects topic for 2027 coordinated enforcement action",
+      "summary": "Brussels, 11 November – During its latest plenary, the EDPB has adopted a statement on the first review of the functioning of the adequacy decision of the Republic of Korea and the final version of the recommendations on the application for approval and on the elements and princi…",
+      "url": "https://www.edpb.europa.eu/news/edpb-adopts-statement-on-review-of-the-republic-of-korea-adequacy-processor-bcr_en",
+      "published": "2026-11-11",
+      "source": "EDPB",
+      "source_url": "https://www.edpb.europa.eu",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "",
+      "regulation_ids": [],
+      "priority": "medium"
     },
     {
       "id": "a46c26851925",
@@ -1038,469 +1470,6 @@
         "GDPR"
       ],
       "priority": "medium"
-    },
-    {
-      "id": "9420df303c30",
-      "title": "AP onderzoekt websites vanwege misleidende cookiebanner",
-      "summary": "De Autoriteit Persoonsgegevens (AP) is een onderzoek gestart naar 2 organisaties die een misleidende cookiebanner blijven gebruiken op hun website, ondanks uitleg en een waarschuwing van de AP. De cookiebanner van deze organisaties heeft geen direct zichtbare knop waarmee website…",
-      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-onderzoekt-websites-vanwege-misleidende-cookiebanner",
-      "published": "2026-10-16",
-      "source": "AP-NL",
-      "source_url": "https://autoriteitpersoonsgegevens.nl",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "Dutch AP investigates two organizations for deceptive cookie banners lacking clear consent buttons. Enforcement action on GDPR consent requirement violations.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "high"
-    },
-    {
-      "id": "dbedb621bf9e",
-      "title": "Ordre du jour de la séance plénière du 15 octobre 2026",
-      "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 15 octobre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
-      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-15-octobre-2026",
-      "published": "2026-10-15",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "CNIL plenary session agenda October 15, 2026. Administrative meeting notice without compliance impact.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "b4e3cb28dd2f",
-      "title": "EBA E-mail alert 14 October, 2026",
-      "summary": "EBA E-mail alert 14 October, 2026 Date 14/10/2026 Anonymous (not verified) Wed, 10/14/2026 - 17:00 News &amp; Press ​The EBA classifies USDC as the first significant e-money token in the European Union",
-      "url": "https://www.eba.europa.eu/node/20099",
-      "published": "2026-10-14",
-      "source": "EBA",
-      "source_url": "https://www.eba.europa.eu",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "EBA classifies USDC as first significant e-money token in EU. Regulatory classification announcement affecting digital asset compliance.",
-      "regulation_ids": [
-        "EU_MICA"
-      ],
-      "priority": "medium"
-    },
-    {
-      "id": "4b3a739cc4e1",
-      "title": "Clôture de l’injonction prononcée à l’encontre de GOOGLE",
-      "summary": "Par décision du 23 septembre 2026, la formation restreinte de la CNIL a clos l’injonction prononcée le 1er septembre 2025 à l’encontre des sociétés GOOGLE LLC et GOOGLE IRELAND LIMITED.",
-      "url": "https://www.cnil.fr/fr/cloture-injonction-google",
-      "published": "2026-10-14",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "CNIL closes enforcement order against Google. Resolution of GDPR compliance action against Google LLC and Google Ireland Limited.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "high"
-    },
-    {
-      "id": "7ad89d611da4",
-      "title": "Nieuwe EDPB-guidelines over samenspel DSA/AVG en AVG-boetes",
-      "summary": "De European Data Protection Board (EDPB) heeft nieuwe guidelines vastgesteld voor de wisselwerking tussen de Algemene verordening gegevensbescherming (AVG) en de Digital Services Act (DSA). Daarnaast stelde de EDPB nieuwe guidelines op voor de procedure rond het opleggen van AVG-…",
-      "url": "https://autoriteitpersoonsgegevens.nl/actueel/nieuwe-edpb-guidelines-over-samenspel-dsaavg-en-avg-boetes",
-      "published": "2026-10-14",
-      "source": "AP-NL",
-      "source_url": "https://autoriteitpersoonsgegevens.nl",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "EDPB establishes new guidelines on DSA/GDPR interaction and GDPR fines procedures. Regulatory guidance clarifying interplay between digital services and data protection.",
-      "regulation_ids": [
-        "GDPR",
-        "EU_DSA"
-      ],
-      "priority": "medium"
-    },
-    {
-      "id": "659406238697",
-      "title": "EDPB publishes statement on the data protection challenges of smart glasses",
-      "summary": "Brussels, 13 October – During its latest plenary, the EDPB has adopted statement 1/2026 on smart glasses and published the report “The connected gaze. Video recording, surveillance and administering evidence in the age of smart glasses” *, developed in the context of the Support …",
-      "url": "https://www.edpb.europa.eu/news/edpb-publishes-statement-on-the-data-protection-challenges-of-smart-glasses_en",
-      "published": "2026-10-13",
-      "source": "EDPB",
-      "source_url": "https://www.edpb.europa.eu",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "EDPB publishes statement on smart glasses data protection challenges, including video recording & surveillance issues. Guidance on privacy implications of emerging technology.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "medium"
-    },
-    {
-      "id": "26d3c320dc78",
-      "title": "EBA E-mail alert 13 October, 2026",
-      "summary": "EBA E-mail alert 13 October, 2026 Date 13/10/2026 Anonymous (not verified) Tue, 10/13/2026 - 17:00 News &amp; Press European Supervisory Authorities set priorities for 2027",
-      "url": "https://www.eba.europa.eu/node/20094",
-      "published": "2026-10-13",
-      "source": "EBA",
-      "source_url": "https://www.eba.europa.eu",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "European Supervisory Authorities announce 2027 regulatory priorities. Forward guidance on financial regulatory focus.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "fc7865bf7518",
-      "title": "Le CEPD publie une déclaration sur les enjeux de protection des données liés aux lunettes connectées",
-      "summary": "Lors de sa dernière plénière, le CEPD a adopté une déclaration sur les lunettes connectées et publié le rapport intitulé « Le regard connecté. Une sociologie des usages et des défis liés aux lunettes connectées », élaboré dans le cadre du programme de réserve d’experts (Support P…",
-      "url": "https://www.cnil.fr/fr/cepd-declaration-lunettes-connectees",
-      "published": "2026-10-13",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "EDPB publishes statement on smart glasses data protection challenges including video surveillance issues. Guidance on privacy implications of wearable recording technology.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "medium"
-    },
-    {
-      "id": "1142e7703921",
-      "title": "EBA E-mail alert 12 October, 2026",
-      "summary": "EBA E-mail alert 12 October, 2026 Date 12/10/2026 Anonymous (not verified) Mon, 10/12/2026 - 17:00 News &amp; Press The EBA publishes Final Report on draft amendments to technical standards on prudential requirements for central securities depositories ​The EBA releases the final…",
-      "url": "https://www.eba.europa.eu/node/20089",
-      "published": "2026-10-12",
-      "source": "EBA",
-      "source_url": "https://www.eba.europa.eu",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "EBA publishes final report on prudential requirements for central securities depositories. Technical standards update for financial infrastructure.",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "021473a4062c",
-      "title": "APPAAsia Pacific Privacy Authorities",
-      "summary": "",
-      "url": "https://www.appaforum.org/",
-      "published": "2026-10-12",
-      "source": "PIPC-KR",
-      "source_url": "https://www.appaforum.org",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "apac"
-      ],
-      "ai_summary": "General update on Asia Pacific Privacy Authorities activities. No specific compliance enforcement or binding requirements disclosed.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "6c2c36c2c39d",
-      "title": "PAIA Fees Structure",
-      "summary": "",
-      "url": "https://inforegulator.org.za/paia-fees-structure-2/",
-      "published": "2026-10-12",
-      "source": "InfoReg-ZA",
-      "source_url": "https://inforegulator.org.za",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "africa"
-      ],
-      "ai_summary": "Update on PAIA fees structure in South Africa. Administrative clarification with no new binding compliance requirements.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "933f891b75bc",
-      "title": "Prudential and reporting standards",
-      "summary": "",
-      "url": "https://www.apra.gov.au/banking/Prudential-and-reporting-standards",
-      "published": "2026-10-12",
-      "source": "APRA-AU",
-      "source_url": "https://www.apra.gov.au",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "australia"
-      ],
-      "ai_summary": "APRA prudential and reporting standards update. General guidance publication on regulatory standards.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "452590fa4762",
-      "title": "Italian DPA fines Wind Tre EUR 16 700 000 for unlawful telemarketing and data protection infringements",
-      "summary": "Background information Date of final decision: 05/06/2026 National case Controller: Wind Tre S.p.A. Legal Reference(s): Article 5 (Principles relating to processing of personal data), Article 6 (Lawfulness of processing), Article 12 (Transparent information, communication and mod…",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-wind-tre-eur-16-700-000-for-unlawful-telemarketing-and-data-protection_en",
-      "published": "2026-10-12",
-      "source": "EDPB",
-      "source_url": "https://www.edpb.europa.eu",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "Italian DPA fined Wind Tre €16.7M for unlawful telemarketing and GDPR violations including principles and lawfulness infringements. Enforcement action with binding fine now effective.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "high"
-    },
-    {
-      "id": "844df392d528",
-      "title": "Rencontres Informatique & Libertés 2026 : voir la rediffusion de l'évènement",
-      "summary": "La CNIL a organisé la 2ème édition de ses Rencontres Informatique &amp;amp; Libertés le mardi 29&amp;nbsp;septembre 2026. Cette matinée a été l'occasion d’échanger sur différents sujets en lien avec la protection des données, notamment l’essor des lunettes connectées ou le rôle d…",
-      "url": "https://www.cnil.fr/fr/ril-2026",
-      "published": "2026-10-09",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "93d8836025e8",
-      "title": "Italian DPA fines IQVIA EUR 7 000 000 for unlawful processing of patients’ health data",
-      "summary": "Background information Date of final decision: 23 September 2026 National case Controller: IQVIA Solutions Italy S.r.l Legal Reference(s): Article 5 (Principles relating to processing of personal data), Article 9 (Processing of special categories of personal data), &nbsp;Article …",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-iqvia-eur-7-000-000-for-unlawful-processing-of-patients-health-data_en",
-      "published": "2026-10-09",
-      "source": "EDPB",
-      "source_url": "https://www.edpb.europa.eu",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "Italian DPA fined IQVIA €7M for unlawful processing of patients' health data violating GDPR principles and special category protections. Enforcement action with binding fine now effective.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "high"
-    },
-    {
-      "id": "3a36f94efa1f",
-      "title": "Italian DPA fines security company EUR 39 000 for violations concerning employees’ data",
-      "summary": "Background information Date of final decision: 6 August 2026 National case Controller: La Patria S.p.A. Legal Reference(s): Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), Article 13 (Information to be provide…",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-security-company-eur-39-000-for-violations-concerning-employees-data_en",
-      "published": "2026-10-09",
-      "source": "EDPB",
-      "source_url": "https://www.edpb.europa.eu",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "Italian DPA fined La Patria €39,000 for GDPR violations concerning employee data transparency and information rights. Enforcement action with binding fine now effective.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "high"
-    },
-    {
-      "id": "79e18ba1b374",
-      "title": "Italian DPA fines Emirates EUR 180 000 for infringements concerning passengers’ health data",
-      "summary": "Background information Date of final decision: 14 May 2026 National case Controller: Emirates Legal Reference(s): Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights of th…",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-emirates-eur-180-000-for-infringements-concerning-passengers-health-data_en",
-      "published": "2026-10-09",
-      "source": "EDPB",
-      "source_url": "https://www.edpb.europa.eu",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "Italian DPA fined Emirates €180,000 for GDPR infringements regarding passenger health data processing principles and transparency. Enforcement action with binding fine now effective.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "high"
-    },
-    {
-      "id": "d932722a96fc",
-      "title": "Italian DPA fines BBVA EUR 5 508 000 for failing to respect a customer’s objection to direct marketing",
-      "summary": "Background information Date of final decision: 3 July 2026 National case Controller: Banco Bilbao Vizcaya Argentaria, S.A., Italian branch (BBVA) Legal Reference(s): Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication…",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-bbva-eur-5-508-000-for-failing-to-respect-a-customers-objection-to-direct_en",
-      "published": "2026-10-09",
-      "source": "EDPB",
-      "source_url": "https://www.edpb.europa.eu",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "Italian DPA fined BBVA €5.508M for failing to respect customer objections to direct marketing under GDPR. Enforcement action with binding fine now effective.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "high"
-    },
-    {
-      "id": "bff7bc6fc4f4",
-      "title": "EBA E-mail alert 9 October, 2026",
-      "summary": "EBA E-mail alert 9 October, 2026 Date 09/10/2026 Anonymous (not verified) Fri, 10/09/2026 - 17:45 News &amp; Press EBA CRR3/CRD6 dashboard shows banks maintain capital levels well above minimum requirements under the fully loaded Basel III framework Procurement Ex-ante publicity …",
-      "url": "https://www.eba.europa.eu/node/20084",
-      "published": "2026-10-09",
-      "source": "EBA",
-      "source_url": "https://www.eba.europa.eu",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "EBA alert on bank capital levels and Basel III framework compliance. General regulatory dashboard update with no new enforcement.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "3d46410c37df",
-      "title": "AP zet volgende stap in toezicht op AI",
-      "summary": "De Autoriteit Persoonsgegevens (AP) maakt zich verder klaar voor het toezicht op artificiële intelligentie (AI). Met de start van de nieuwe directie Toezicht en Coördinatie AI/Algoritmes (TCA) krijgt de taakopbouw steeds concreter vorm. De nieuwe directie gaat verder met het coör…",
-      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-zet-volgende-stap-in-toezicht-op-ai",
-      "published": "2026-10-09",
-      "source": "AP-NL",
-      "source_url": "https://autoriteitpersoonsgegevens.nl",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "Dutch DPA establishing new AI/algorithm oversight directorate to prepare for AI regulation compliance. Institutional development for future enforcement.",
-      "regulation_ids": [
-        "AI_ACT"
-      ],
-      "priority": "medium"
-    },
-    {
-      "id": "a70cbf268739",
-      "title": "Swedish DPA fines Miljödata i Karlskrona approximately EUR 160 000 for insufficient technical and organisational measures to ensure information security",
-      "summary": "Background information Date of final decision: 22/09/2026 National case Legal Reference(s): Article 32 (Security of processing) Decision: Administrative fine Website topics: Cybersecurity, personal data breaches Summary of the Decision Origin of the case In August 2025, the IT se…",
-      "url": "https://www.edpb.europa.eu/news/swedish-dpa-fines-miljodata-i-karlskrona-approximately-eur-160-000-for-insufficient-technical_en",
-      "published": "2026-10-08",
-      "source": "EDPB",
-      "source_url": "https://www.edpb.europa.eu",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "Swedish DPA fined Miljödata approximately €160,000 for insufficient technical and organisational security measures under GDPR Article 32. Enforcement action with binding fine now effective.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "high"
-    },
-    {
-      "id": "555445145548",
-      "title": "Hellenic DPA decision on a data breach involving E.E.T.A.A. S.A. as processor for the Ministry of Social Cohesion and Family Affairs",
-      "summary": "Background information Date of final decision: 28/07/2026 National case Controller: Ministry of Social Cohesion and Family Affairs Legal Reference(s): Article 25 (Data protection by design and by default), Article 28 (Processor), Article 32 (Security of processing), Article 33 (N…",
-      "url": "https://www.edpb.europa.eu/news/hellenic-dpa-decision-on-a-data-breach-involving-eetaa-sa-as-processor-for-the-ministry-of_en",
-      "published": "2026-10-08",
-      "source": "EDPB",
-      "source_url": "https://www.edpb.europa.eu",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "Hellenic DPA decision on data breach involving E.E.T.A.A. processor for Ministry of Social Cohesion addressing GDPR design, security and notification obligations. Enforcement action disclosed.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "high"
-    },
-    {
-      "id": "8e78918dd160",
-      "title": "Dutch DPA fines Uber EUR 824 990 000 for unlawful automated decision-making and insufficient information on profiling",
-      "summary": "Background information Cross-border case Controller: Uber B.V Legal Reference(s): Article 22 (Automated individual decision making, including profiling) and Article 13 (Information to be provided where personal data are collected from the data subject) Decision: Administrative fi…",
-      "url": "https://www.edpb.europa.eu/news/dutch-dpa-fines-uber-eur-824-990-000-for-unlawful-automated-decision-making-and-insufficient_en",
-      "published": "2026-10-08",
-      "source": "EDPB",
-      "source_url": "https://www.edpb.europa.eu",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "Dutch DPA fined Uber €824.99M for unlawful automated decision-making and insufficient profiling disclosures under GDPR Articles 22 and 13. Record enforcement action now effective.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "high"
-    },
-    {
-      "id": "24b9aea343ac",
-      "title": "Ordre du jour de la séance plénière du 8 octobre 2026",
-      "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 8 octobre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
-      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-8-octobre-2026",
-      "published": "2026-10-08",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "CNIL plenary session agenda for October 8, 2026. Administrative meeting notice with no specific enforcement actions disclosed.",
-      "regulation_ids": [],
-      "priority": "low"
     }
   ]
 }
