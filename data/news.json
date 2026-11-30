@@ -1,6 +1,363 @@
 {
-  "last_updated": "2026-11-23",
+  "last_updated": "2026-11-30",
   "items": [
+    {
+      "id": "021473a4062c",
+      "title": "APPAAsia Pacific Privacy Authorities",
+      "summary": "",
+      "url": "https://www.appaforum.org/",
+      "published": "2026-11-30",
+      "source": "PIPC-KR",
+      "source_url": "https://www.appaforum.org",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "apac"
+      ],
+      "ai_summary": "PIPC participates in Asia Pacific Privacy Authorities forum discussing regional privacy enforcement and cooperation.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "6c2c36c2c39d",
+      "title": "PAIA Fees Structure",
+      "summary": "",
+      "url": "https://inforegulator.org.za/paia-fees-structure-2/",
+      "published": "2026-11-30",
+      "source": "InfoReg-ZA",
+      "source_url": "https://inforegulator.org.za",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "africa"
+      ],
+      "ai_summary": "PAIA fees structure update for South African information access requests under PAIA procedures.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "df8b105aa4ae",
+      "title": "PAIA annual Report",
+      "summary": "",
+      "url": "https://inforegulator.org.za/paia-annual-report/",
+      "published": "2026-11-30",
+      "source": "InfoReg-ZA",
+      "source_url": "https://inforegulator.org.za",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "africa"
+      ],
+      "ai_summary": "PAIA annual report on South African information access enforcement and statistics.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "22edc1593ea4",
+      "title": "Enforcement Notices",
+      "summary": "",
+      "url": "https://inforegulator.org.za/enforcement-notices/",
+      "published": "2026-11-30",
+      "source": "InfoReg-ZA",
+      "source_url": "https://inforegulator.org.za",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "africa"
+      ],
+      "ai_summary": "PAIA enforcement notices issued for non-compliance with South African information access obligations.",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "85922f911edf",
+      "title": "Rules of Procedures",
+      "summary": "",
+      "url": "https://inforegulator.org.za/rules-of-procedures/",
+      "published": "2026-11-30",
+      "source": "InfoReg-ZA",
+      "source_url": "https://inforegulator.org.za",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "africa"
+      ],
+      "ai_summary": "PAIA rules of procedure clarification for information access requests in South Africa.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "89e59c24e3e6",
+      "title": "40th International Conference of Data Protection and Privacy Commissioners ( ICDPPC) in Brussels from 22-25 October 2018",
+      "summary": "",
+      "url": "https://inforegulator.org.za/2020/07/10/40th-international-conference-of-data-protection-and-privacy-commissioners/",
+      "published": "2026-11-30",
+      "source": "InfoReg-ZA",
+      "source_url": "https://inforegulator.org.za",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "africa"
+      ],
+      "ai_summary": "ICDPPC conference 2018 in Brussels bringing together global data protection commissioners.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "933f891b75bc",
+      "title": "Prudential and reporting standards",
+      "summary": "",
+      "url": "https://www.apra.gov.au/banking/Prudential-and-reporting-standards",
+      "published": "2026-11-30",
+      "source": "APRA-AU",
+      "source_url": "https://www.apra.gov.au",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "australia"
+      ],
+      "ai_summary": "APRA updates prudential and reporting standards for Australian regulated entities.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "777b78a48c16",
+      "title": "EBA E-mail alert 30 November, 2026",
+      "summary": "EBA E-mail alert 30 November, 2026 Date 30/11/2026 Anonymous (not verified) Mon, 11/30/2026 - 17:00 News &amp; Press ​Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents",
+      "url": "https://www.eba.europa.eu/node/20311",
+      "published": "2026-11-30",
+      "source": "EBA",
+      "source_url": "https://www.eba.europa.eu",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "Joint Board of Appeal dismisses DallBogg Life and Health AD appeal against EIOPA document access.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "3eecc16da7f2",
+      "title": "Chatbot moet klanten en burgers helpen, niet van het kastje naar de muur sturen",
+      "summary": "Chatbots worden steeds vaker ingezet om klanten en burgers te helpen, maar de kwaliteit schiet vaak tekort. De Autoriteit Consument &amp; Markt (ACM) en de Autoriteit Persoonsgegevens (AP) publiceren daarom een eerste versie van een leidraad voor verantwoorde en effectieve inzet …",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/chatbot-moet-klanten-en-burgers-helpen-niet-van-het-kastje-naar-de-muur-sturen",
+      "published": "2026-11-30",
+      "source": "AP-NL",
+      "source_url": "https://autoriteitpersoonsgegevens.nl",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "ACM and AP publish guidance on responsible and effective chatbot deployment for customer and citizen service.",
+      "regulation_ids": [
+        "GDPR"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "e8ca5dfe6b0a",
+      "title": "EBA E-mail alert 27 November, 2026",
+      "summary": "EBA E-mail alert 27 November, 2026 Date 27/11/2026 Anonymous (not verified) Fri, 11/27/2026 - 17:00 Procurement Call for expression of interest – Donation of IT equipment",
+      "url": "https://www.eba.europa.eu/node/20308",
+      "published": "2026-11-27",
+      "source": "EBA",
+      "source_url": "https://www.eba.europa.eu",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "EBA procurement call for expression of interest on IT equipment donation.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "06f24909c5a6",
+      "title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
+      "summary": "Avec la publication du guide «&amp;nbsp;IA en contexte de soins&amp;nbsp;: accompagner le bon usage&amp;nbsp;» qu’elles ont conjointement élaboré, la Haute Autorité de santé (HAS) et la CNIL se mobilisent pour accompagner les acteurs de la santé en clarifiant les règles et les bo…",
+      "url": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
+      "published": "2026-11-27",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "CNIL and HAS publish joint guidance on AI in healthcare contexts, clarifying compliance rules for healthcare providers.",
+      "regulation_ids": [
+        "GDPR",
+        "AI_ACT"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "ec5507c8f3d4",
+      "title": "EBA E-mail alert 26 November, 2026",
+      "summary": "EBA E-mail alert 26 November, 2026 Date 26/11/2026 Anonymous (not verified) Thu, 11/26/2026 - 17:00 News &amp; Press The EBA follow-up review confirms high level of supervisory convergence in applying default rules across the EU/EEA",
+      "url": "https://www.eba.europa.eu/node/20304",
+      "published": "2026-11-26",
+      "source": "EBA",
+      "source_url": "https://www.eba.europa.eu",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "EBA confirms high supervisory convergence in EU/EEA default rules application across banking sector.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "a11fcec8dc17",
+      "title": "Ordre du jour de la séance plénière du 26 novembre 2026",
+      "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 26 novembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
+      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-26-novembre-2026",
+      "published": "2026-11-26",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "CNIL plenary session agenda for November 26, 2026 meeting.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "beb67adbec71",
+      "title": "Hellenic DPA fines Teleperformance Greece EUR 100 000 for GDPR breaches",
+      "summary": "Background information Date of final decision: 05/10/2026 National case Controller: TELEPERFORMANCE GREECE Legal References: Articles 5 (Principles relating to processing of personal data), 12 (Transparent information, communication and modalities for the exercise of the rights o…",
+      "url": "https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en",
+      "published": "2026-11-25",
+      "source": "EDPB",
+      "source_url": "https://www.edpb.europa.eu",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "Hellenic DPA fines Teleperformance Greece €100,000 for GDPR violations including data principles and transparency breaches.",
+      "regulation_ids": [
+        "GDPR"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "fc0896d2dc32",
+      "title": "EBA E-mail alert 25 November, 2026",
+      "summary": "EBA E-mail alert 25 November, 2026 Date 25/11/2026 Anonymous (not verified) Wed, 11/25/2026 - 17:00 News &amp; Press The EBA examines the use of stablecoins, including EMTs, in decentralised finance ​EBA publishes hotfix for the reporting framework v4.4 - Phase 1",
+      "url": "https://www.eba.europa.eu/node/20237",
+      "published": "2026-11-25",
+      "source": "EBA",
+      "source_url": "https://www.eba.europa.eu",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "EBA examines stablecoins in decentralized finance and publishes hotfix for reporting framework v4.4.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "0e483e852bf5",
+      "title": "AP: Gemeenten, wijs bedreigde mensen op de mogelijkheid van een briefadres",
+      "summary": "Wanneer door een datalek woonadressen bekend worden, is dat extra gevaarlijk voor mensen die worden bedreigd, gestalkt of die te maken hebben (gehad) met huiselijk geweld en zijn gevlucht. Op de Internationale Dag tegen Geweld tegen Vrouwen roept de Autoriteit Persoonsgegevens (A…",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-gemeenten-wijs-bedreigde-mensen-op-de-mogelijkheid-van-een-briefadres",
+      "published": "2026-11-25",
+      "source": "AP-NL",
+      "source_url": "https://autoriteitpersoonsgegevens.nl",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "AP urges Dutch municipalities to inform threatened individuals about mailbox address options following data breaches.",
+      "regulation_ids": [
+        "GDPR"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "2fbe2b7dde35",
+      "title": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?",
+      "summary": "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce n’est pas systématique. Comment clarifier les rôles de chacun…",
+      "url": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
+      "published": "2026-11-24",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "CNIL clarifies delivery sector responsibilities under GDPR regarding data controller roles and obligations.",
+      "regulation_ids": [
+        "GDPR"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "eebd41663b05",
+      "title": "AP neemt deel aan online rondetafel over AVG-gedragscodes",
+      "summary": "Hoe zorgt een IT-organisatie voor een praktische en aantoonbare naleving van de Algemene verordening gegevensbescherming (AVG)? En welke rol kan een goedgekeurde AVG-gedragscode daarbij spelen, zoals de Data Pro Code? Deze vragen staan centraal tijdens een online rondetafel van b…",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-neemt-deel-aan-online-rondetafel-over-avg-gedragscodes",
+      "published": "2026-11-24",
+      "source": "AP-NL",
+      "source_url": "https://autoriteitpersoonsgegevens.nl",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "AP participates in roundtable discussion on GDPR behavioral codes and practical compliance implementation.",
+      "regulation_ids": [
+        "GDPR"
+      ],
+      "priority": "low"
+    },
+    {
+      "id": "f11f62044fee",
+      "title": "Contrôles de la CNIL : une charte pour tout comprendre",
+      "summary": "La CNIL peut effectuer des contrôles auprès de l’ensemble des organismes qui traitent des données personnelles. Afin d’assurer une plus grande transparence sur cette activité et favoriser le bon déroulement des investigations, la CNIL présente une charte des contrôles.",
+      "url": "https://www.cnil.fr/fr/controles-de-la-cnil-une-charte-pour-tout-comprendre",
+      "published": "2026-11-23",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "CNIL publishes charter on controls and enforcement procedures for transparency and investigation conduct.",
+      "regulation_ids": [
+        "GDPR"
+      ],
+      "priority": "medium"
+    },
     {
       "id": "375d50a0c636",
       "title": "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
@@ -1113,362 +1470,6 @@
       ],
       "ai_summary": "",
       "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "df6ad1449dae",
-      "title": "EBA E-mail alert 23 October, 2026",
-      "summary": "EBA E-mail alert 23 October, 2026 Date 23/10/2026 Anonymous (not verified) Fri, 10/23/2026 - 17:00 News &amp; Press ​The EBA appoints Kristīne Černaja-Mežmale as its new Vice-Chair",
-      "url": "https://www.eba.europa.eu/node/20125",
-      "published": "2026-10-23",
-      "source": "EBA",
-      "source_url": "https://www.eba.europa.eu",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "f03af86dde99",
-      "title": "EBA E-mail alert 22 October, 2026",
-      "summary": "EBA E-mail alert 22 October, 2026 Date 22/10/2026 Anonymous (not verified) Thu, 10/22/2026 - 17:00 News &amp; Press The ​EBA extends some consultation deadlines due to website maintenance​",
-      "url": "https://www.eba.europa.eu/node/20121",
-      "published": "2026-10-22",
-      "source": "EBA",
-      "source_url": "https://www.eba.europa.eu",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "d7fec0bf7c00",
-      "title": "Ordre du jour de la séance plénière du 22 octobre 2026",
-      "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 22 octobre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
-      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-22-octobre-2026",
-      "published": "2026-10-22",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "c8f46e5ff1ac",
-      "title": "Journée RGPD à Poitiers : cybersécurité, IA et conformité au cœur des enjeux de protection des données",
-      "summary": "La CNIL organise une nouvelle Journée RGPD à Poitiers le 1er décembre 2026. Cet évènement sera l’occasion d’échanger avec les acteurs du territoire sur les actualités en matière de protection des données personnelles et les enjeux concrets auxquels sont confrontés les professionn…",
-      "url": "https://www.cnil.fr/fr/journee-rgpd-2026-poitiers",
-      "published": "2026-10-20",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "7bb7409eedcc",
-      "title": "GPAGlobal Privacy Assembly",
-      "summary": "",
-      "url": "https://globalprivacyassembly.org/",
-      "published": "2026-10-19",
-      "source": "PIPC-KR",
-      "source_url": "https://globalprivacyassembly.org",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "apac"
-      ],
-      "ai_summary": "Global Privacy Assembly meeting. No specific compliance impact information provided.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "cab8ef7d0070",
-      "title": "GPENGlobal Privacy Enforcement Network",
-      "summary": "",
-      "url": "https://www.privacyenforcement.net/",
-      "published": "2026-10-19",
-      "source": "PIPC-KR",
-      "source_url": "https://www.privacyenforcement.net",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "apac"
-      ],
-      "ai_summary": "Global Privacy Enforcement Network update. No specific compliance impact information provided.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "ae0ba240aa19",
-      "title": "Activate a Government Service on the Federal Network",
-      "summary": "",
-      "url": "https://tdra.gov.ae/en/Services/activate-a-government-service-on-the-federal-network",
-      "published": "2026-10-19",
-      "source": "TDRA-UAE",
-      "source_url": "https://tdra.gov.ae",
-      "categories": [
-        "cybersecurity",
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "mena"
-      ],
-      "ai_summary": "UAE government service activation on federal network. No data protection compliance impact identified.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "e3770b9b136b",
-      "title": "Contact TDRA Leadership",
-      "summary": "",
-      "url": "https://tdra.gov.ae/en/Participation/contact-tdra-leadership",
-      "published": "2026-10-19",
-      "source": "TDRA-UAE",
-      "source_url": "https://tdra.gov.ae",
-      "categories": [
-        "cybersecurity",
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "mena"
-      ],
-      "ai_summary": "TDRA leadership contact information. No compliance-related content.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "2d31d51ed0ea",
-      "title": "Chairman of the Board Message",
-      "summary": "",
-      "url": "https://tdra.gov.ae/en/About/chairman-of-the-board-message",
-      "published": "2026-10-19",
-      "source": "TDRA-UAE",
-      "source_url": "https://tdra.gov.ae",
-      "categories": [
-        "cybersecurity",
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "mena"
-      ],
-      "ai_summary": "Chairman message from UAE telecom authority. No regulatory compliance impact identified.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "271c905489f9",
-      "title": "Regulations and Ruling",
-      "summary": "",
-      "url": "https://tdra.gov.ae/en/About/regulations-and-ruling",
-      "published": "2026-10-19",
-      "source": "TDRA-UAE",
-      "source_url": "https://tdra.gov.ae",
-      "categories": [
-        "cybersecurity",
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "mena"
-      ],
-      "ai_summary": "UAE regulations and ruling publication. Insufficient detail to identify specific compliance impact.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "6a03bbf0645f",
-      "title": "APRA Connect Taxonomy Artefacts",
-      "summary": "",
-      "url": "https://www.apra.gov.au/apra-connect/apra-connect-taxonomy-artefacts",
-      "published": "2026-10-19",
-      "source": "APRA-AU",
-      "source_url": "https://www.apra.gov.au",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "australia"
-      ],
-      "ai_summary": "APRA taxonomy artefacts publication for financial reporting. No direct compliance requirement identified.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "0ced4be05efd",
-      "title": "Financial Claims Scheme",
-      "summary": "",
-      "url": "https://www.apra.gov.au/financial-claims-scheme",
-      "published": "2026-10-19",
-      "source": "APRA-AU",
-      "source_url": "https://www.apra.gov.au",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "australia"
-      ],
-      "ai_summary": "Australian Financial Claims Scheme overview. General depositor protection framework information.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "43ff861bded2",
-      "title": "Overview of the Financial Claims Scheme",
-      "summary": "",
-      "url": "https://www.apra.gov.au/financial-claims-scheme/overview-financial-claims-scheme",
-      "published": "2026-10-19",
-      "source": "APRA-AU",
-      "source_url": "https://www.apra.gov.au",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "australia"
-      ],
-      "ai_summary": "Financial Claims Scheme overview. General information on Australian depositor protection.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "6b483b1190c7",
-      "title": "Revoir le webinaire - Nouveau régime de la prospection téléphonique : comment et quand recueillir le consentement de la personne concernée ?",
-      "summary": "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers&amp;nbsp;une série de webinaires. Retrouvez ce nouvel épisode consacré à la prospection téléphonique.",
-      "url": "https://www.cnil.fr/fr/webinaire-demarchage-telephonique",
-      "published": "2026-10-19",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "CNIL webinar on telemarketing prospection consent rules. Guidance on GDPR-compliant telephonic outreach consent requirements.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "medium"
-    },
-    {
-      "id": "d1fefb7e3a67",
-      "title": "Norwegian DPA fines Xandr EUR 8 600 000 for unlawful processing of personal data",
-      "summary": "Background information Date of final decision: 2 October 2026 National case&nbsp; Controller: Xandr Inc. Legal References: Article 6 (Lawfulness of processing), Article 9 (Processing of special categories of personal data) Decision: Administrative fine Key words: Fines, Basic pri…",
-      "url": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-xandr-eur-8-600-000-for-unlawful-processing-of-personal-data_en",
-      "published": "2026-10-16",
-      "source": "EDPB",
-      "source_url": "https://www.edpb.europa.eu",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "Norwegian DPA fines Xandr €8.6M for unlawful personal data processing. Enforcement action demonstrates GDPR Articles 6 & 9 violation consequences.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "high"
-    },
-    {
-      "id": "820411df2b97",
-      "title": "EBA E-mail alert 16 October, 2026",
-      "summary": "EBA E-mail alert 16 October, 2026 Date 16/10/2026 Anonymous (not verified) Fri, 10/16/2026 - 17:00 Final Q&amp;As 2026_7854 Incoherent formulae on the validation rule v0478_m 2026_7867 Validity of validation rule v903610",
-      "url": "https://www.eba.europa.eu/node/20106",
-      "published": "2026-10-16",
-      "source": "EBA",
-      "source_url": "https://www.eba.europa.eu",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "EBA technical Q&A updates on validation rules. Minor technical clarifications for banking compliance.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "aaebf12b008c",
-      "title": "De la protection des données à la création de valeur en finance : des autorités européennes publient une étude et des bonnes pratiques",
-      "summary": "La CNIL, l’ICO et la CNPD publient leur étude conjointe «&amp;nbsp;De la protection des données à la création de valeur en finance&amp;nbsp;: évaluation des données, comptabilité, fusions-acquisitions et gouvernance&amp;nbsp;», rassemblant analyses et bonnes pratiques à destinati…",
-      "url": "https://www.cnil.fr/fr/protection-donnees-valeur-finance-etude-autorites-europeennes",
-      "published": "2026-10-16",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "CNIL, ICO, CNPD publish joint study on data protection value creation in finance. Best practices guidance on data governance compliance.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "medium"
-    },
-    {
-      "id": "8da07efb6db3",
-      "title": "Reconstitution d’adresses électroniques professionnelles : dans quel cadre est-ce autorisé ?",
-      "summary": "La reconstitution d’adresses électroniques professionnelles à partir de données accessibles en ligne est utilisée pour contacter des interlocuteurs, notamment dans le cadre de la prospection. Elle est encadrée par le RGPD et ne peut reposer sur l’intérêt légitime que si certaines…",
-      "url": "https://www.cnil.fr/fr/reconstitution-adresses-professionnelles-quel-cadre",
-      "published": "2026-10-16",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "CNIL clarifies professional email address reconstruction rules under GDPR. Guidance on lawful basis for prospecting via reconstituted contact information.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "medium"
-    },
-    {
-      "id": "c95fe100c835",
-      "title": "Reconstitution d’adresses électroniques professionnelles : quels sont vos droits ?",
-      "summary": "Lorsque vos données personnelles sont accessibles sur Internet, elles peuvent être récupérées par des organismes pour reconstituer votre adresse électronique professionnelle, notamment pour faire de la prospection. La reconstitution d’adresse électronique doit respecter le RGPD a…",
-      "url": "https://www.cnil.fr/fr/reconstitution-adresses-professionnelles-vos-droits",
-      "published": "2026-10-16",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "CNIL explains individual rights regarding professional email reconstruction. Data subject rights guidance on internet-harvested contact information.",
-      "regulation_ids": [
-        "GDPR"
-      ],
       "priority": "medium"
     }
   ]
