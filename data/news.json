@@ -1,6 +1,389 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-07",
   "items": [
+    {
+      "id": "7bb7409eedcc",
+      "title": "GPAGlobal Privacy Assembly",
+      "summary": "",
+      "url": "https://globalprivacyassembly.org/",
+      "published": "2026-12-07",
+      "source": "PIPC-KR",
+      "source_url": "https://globalprivacyassembly.org",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "apac"
+      ],
+      "ai_summary": "Global Privacy Assembly convenes privacy regulators to coordinate international data protection standards and enforcement. Limited compliance impact without specific regulatory details.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "cab8ef7d0070",
+      "title": "GPENGlobal Privacy Enforcement Network",
+      "summary": "",
+      "url": "https://www.privacyenforcement.net/",
+      "published": "2026-12-07",
+      "source": "PIPC-KR",
+      "source_url": "https://www.privacyenforcement.net",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "apac"
+      ],
+      "ai_summary": "Global Privacy Enforcement Network coordinates cross-border privacy enforcement actions among regulators. Affects organizations operating internationally regarding privacy compliance coordination.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "ae0ba240aa19",
+      "title": "Activate a Government Service on the Federal Network",
+      "summary": "",
+      "url": "https://tdra.gov.ae/en/Services/activate-a-government-service-on-the-federal-network",
+      "published": "2026-12-07",
+      "source": "TDRA-UAE",
+      "source_url": "https://tdra.gov.ae",
+      "categories": [
+        "cybersecurity",
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "mena"
+      ],
+      "ai_summary": "UAE government service activation on federal network. Minimal compliance relevance without specific regulatory framework details.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "e3770b9b136b",
+      "title": "Contact TDRA Leadership",
+      "summary": "",
+      "url": "https://tdra.gov.ae/en/Participation/contact-tdra-leadership",
+      "published": "2026-12-07",
+      "source": "TDRA-UAE",
+      "source_url": "https://tdra.gov.ae",
+      "categories": [
+        "cybersecurity",
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "mena"
+      ],
+      "ai_summary": "TDRA leadership contact information. Administrative content with no compliance impact.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "2d31d51ed0ea",
+      "title": "Chairman of the Board Message",
+      "summary": "",
+      "url": "https://tdra.gov.ae/en/About/chairman-of-the-board-message",
+      "published": "2026-12-07",
+      "source": "TDRA-UAE",
+      "source_url": "https://tdra.gov.ae",
+      "categories": [
+        "cybersecurity",
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "mena"
+      ],
+      "ai_summary": "TDRA Board Chairman message. Administrative communication with no specific regulatory compliance requirements.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "271c905489f9",
+      "title": "Regulations and Ruling",
+      "summary": "",
+      "url": "https://tdra.gov.ae/en/About/regulations-and-ruling",
+      "published": "2026-12-07",
+      "source": "TDRA-UAE",
+      "source_url": "https://tdra.gov.ae",
+      "categories": [
+        "cybersecurity",
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "mena"
+      ],
+      "ai_summary": "TDRA regulations and rulings overview. Requires review for specific regulatory compliance applicability.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "6a03bbf0645f",
+      "title": "APRA Connect Taxonomy Artefacts",
+      "summary": "",
+      "url": "https://www.apra.gov.au/apra-connect/apra-connect-taxonomy-artefacts",
+      "published": "2026-12-07",
+      "source": "APRA-AU",
+      "source_url": "https://www.apra.gov.au",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "australia"
+      ],
+      "ai_summary": "APRA taxonomy artefacts for financial reporting. Technical reference material with minimal immediate compliance impact.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "0ced4be05efd",
+      "title": "Financial Claims Scheme",
+      "summary": "",
+      "url": "https://www.apra.gov.au/financial-claims-scheme",
+      "published": "2026-12-07",
+      "source": "APRA-AU",
+      "source_url": "https://www.apra.gov.au",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "australia"
+      ],
+      "ai_summary": "Financial Claims Scheme overview for deposit protection. Affects financial institutions' regulatory obligations regarding deposit insurance.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "43ff861bded2",
+      "title": "Overview of the Financial Claims Scheme",
+      "summary": "",
+      "url": "https://www.apra.gov.au/financial-claims-scheme/overview-financial-claims-scheme",
+      "published": "2026-12-07",
+      "source": "APRA-AU",
+      "source_url": "https://www.apra.gov.au",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "australia"
+      ],
+      "ai_summary": "Financial Claims Scheme overview for depositor protection. Financial institutions should ensure compliance with scheme requirements.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "29d25dff9c8b",
+      "title": "EBA E-mail alert 7 December, 2026",
+      "summary": "EBA E-mail alert 7 December, 2026 Date 07/12/2026 Anonymous (not verified) Mon, 12/07/2026 - 17:00 News &amp; Press The EBA consults on Guidelines on supervisory and resolution data requests The EBA publishes roadmap for the delivery of its mandates under the revised Bank Recover…",
+      "url": "https://www.eba.europa.eu/node/20335",
+      "published": "2026-12-07",
+      "source": "EBA",
+      "source_url": "https://www.eba.europa.eu",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "EBA consultation on supervisory and resolution data requests. Financial institutions must monitor consultation for new data reporting requirements.",
+      "regulation_ids": [],
+      "priority": "medium"
+    },
+    {
+      "id": "d9a1efafd4be",
+      "title": "AP: AI versnelt bijna onbeheersbaar, tweedeling samenleving dreigt",
+      "summary": "De ontwikkeling en het gebruik van artificiële intelligentie (AI) gaan veel sneller dan verwacht. Dat biedt grote maatschappelijke en economische kansen. Maar niet iedereen is in staat die kansen in gelijke mate te benutten. De samenleving is hier onvoldoende op voorbereid en AI …",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-ai-versnelt-bijna-onbeheersbaar-tweedeling-samenleving-dreigt",
+      "published": "2026-12-07",
+      "source": "AP-NL",
+      "source_url": "https://autoriteitpersoonsgegevens.nl",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "Dutch AP warns AI development accelerating faster than governance frameworks, creating digital divide. Organizations must implement responsible AI governance compliant with AI_ACT requirements.",
+      "regulation_ids": [
+        "AI_ACT",
+        "GDPR"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "e294ebf26c6f",
+      "title": "EBA E-mail alert 4 December, 2026",
+      "summary": "EBA E-mail alert 4 December, 2026 Date 04/12/2026 Anonymous (not verified) Fri, 12/04/2026 - 17:00 News &amp; Press The EBA publishes its 2027 calendar for key EBA statistical products",
+      "url": "https://www.eba.europa.eu/node/20328",
+      "published": "2026-12-04",
+      "source": "EBA",
+      "source_url": "https://www.eba.europa.eu",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "EBA publishes 2027 calendar for statistical products. Administrative guidance for EU banks on reporting timelines and requirements.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "7c19fb424ecb",
+      "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
+      "summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence artificielle ou à l’éducati…",
+      "url": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+      "published": "2026-12-04",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "CNIL hosts GDPR day in Poitiers discussing cybersecurity, AI, and education. Educational event on privacy compliance in digital contexts.",
+      "regulation_ids": [
+        "GDPR"
+      ],
+      "priority": "low"
+    },
+    {
+      "id": "6de2d60a3a04",
+      "title": "AP: Goed om mensen te wijzen op ongebruikte toeslagen, maar wetsvoorstel moet duidelijker",
+      "summary": "Mensen weten lang niet altijd dat zij recht hebben op bepaalde toeslagen. Dienst Toeslagen, voorheen onderdeel van de Belastingdienst, wil hen hierop gaan wijzen. Een nieuwe wet moet regelen dat dit mag. De Autoriteit Persoonsgegevens (AP) vindt dit een goede zaak. Na het toetsen…",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-goed-om-mensen-te-wijzen-op-ongebruikte-toeslagen-maar-wetsvoorstel-moet-duidelijker",
+      "published": "2026-12-04",
+      "source": "AP-NL",
+      "source_url": "https://autoriteitpersoonsgegevens.nl",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "Dutch AP supports benefits notification law but requires regulatory clarity. Organizations notifying citizens about benefits must ensure GDPR compliance.",
+      "regulation_ids": [
+        "GDPR"
+      ],
+      "priority": "low"
+    },
+    {
+      "id": "d9a8e9db1410",
+      "title": "EBA E-mail alert 3 December, 2026",
+      "summary": "EBA E-mail alert 3 December, 2026 Date 03/12/2026 Anonymous (not verified) Thu, 12/03/2026 - 17:00 News &amp; Press ​Nearly all EU banks use AI, tokenisation is gaining momentum and preparations for quantum-related security risks should begin now, the EBA Innovation Trends Factsh…",
+      "url": "https://www.eba.europa.eu/node/20323",
+      "published": "2026-12-03",
+      "source": "EBA",
+      "source_url": "https://www.eba.europa.eu",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "EBA report shows AI adoption across EU banks and quantum security risks emerging. Financial institutions must assess AI governance and prepare for quantum-related cybersecurity threats.",
+      "regulation_ids": [
+        "AI_ACT",
+        "DORA"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "f2124a8e4071",
+      "title": "Ordre du jour de la séance plénière du 3 décembre 2026",
+      "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 3 décembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
+      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
+      "published": "2026-12-03",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "CNIL plenary session agenda December 3, 2026. Administrative meeting notice with no specific compliance enforcement details.",
+      "regulation_ids": [
+        "GDPR"
+      ],
+      "priority": "low"
+    },
+    {
+      "id": "212a70c506d2",
+      "title": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
+      "summary": "Protection des droits des électeurs, ingérences étrangères… Le lundi 16&amp;nbsp;novembre 2026, la CNIL a organisé un événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences.",
+      "url": "https://www.cnil.fr/fr/air2026",
+      "published": "2026-12-03",
+      "source": "CNIL",
+      "source_url": "https://www.cnil.fr",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "CNIL event on digital ethics in elections addressing voter protection and foreign interference. Privacy organizations must secure electoral data against interference.",
+      "regulation_ids": [
+        "GDPR"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "921cbca6fdea",
+      "title": "Blog: ‘Van gluurbril naar hulpbril’",
+      "summary": "Artificiële intelligentie (AI) biedt geweldige kansen. Maar op dit moment valt vooral op dat AI massasurveillance enorm versnelt, met de AI-camerabril als prangend voorbeeld. Onveilige producten zouden niet op de markt moeten zijn. Dat schrijft Sven Stevenson, AI-directeur bij de…",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/sven-stevenson/blog-van-gluurbril-naar-hulpbril",
+      "published": "2026-12-03",
+      "source": "AP-NL",
+      "source_url": "https://autoriteitpersoonsgegevens.nl",
+      "categories": [
+        "data_privacy"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "Dutch AP director warns AI-enabled surveillance cameras accelerate mass surveillance risks. Organizations deploying AI surveillance must comply with GDPR and ensure products are safe.",
+      "regulation_ids": [
+        "AI_ACT",
+        "GDPR"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "b50410c399e3",
+      "title": "EBA E-mail alert 2 December, 2026",
+      "summary": "EBA E-mail alert 2 December, 2026 Date 02/12/2026 Anonymous (not verified) Wed, 12/02/2026 - 17:00 News &amp; Press ​Latest EBA MREL dashboard shows stable requirements and continued preference for bail-in as resolution strategy",
+      "url": "https://www.eba.europa.eu/node/20317",
+      "published": "2026-12-02",
+      "source": "EBA",
+      "source_url": "https://www.eba.europa.eu",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "EBA MREL dashboard shows stable capital requirements and bail-in resolution strategy. Banks should monitor resolution strategy updates affecting capital planning.",
+      "regulation_ids": [],
+      "priority": "low"
+    },
+    {
+      "id": "c8ae742b62ec",
+      "title": "EBA E-mail alert 1 December, 2026",
+      "summary": "EBA E-mail alert 1 December, 2026 Date 01/12/2026 Anonymous (not verified) Tue, 12/01/2026 - 17:00 News &amp; Press ​The EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scrutiny",
+      "url": "https://www.eba.europa.eu/node/20314",
+      "published": "2026-12-01",
+      "source": "EBA",
+      "source_url": "https://www.eba.europa.eu",
+      "categories": [
+        "finance"
+      ],
+      "jurisdictions": [
+        "eu"
+      ],
+      "ai_summary": "EBA report highlights stablecoin market growth requiring enhanced regulatory scrutiny. Crypto market participants must prepare for increased EU regulatory oversight.",
+      "regulation_ids": [
+        "EU_MICA"
+      ],
+      "priority": "medium"
+    },
     {
       "id": "021473a4062c",
       "title": "APPAAsia Pacific Privacy Authorities",
@@ -1103,372 +1486,6 @@
         "eu"
       ],
       "ai_summary": "EBA publishes revised Guidelines on internal governance with greater proportionality and simplification for banks.",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "f3298b7ed26f",
-      "title": "Ordre du jour de la séance plénière du 5 novembre 2026",
-      "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 5 novembre 2026 à 9&amp;nbsp;h&amp;nbsp;30 avec l’ordre du jour suivant&amp;nbsp;:",
-      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-5-novembre-2026",
-      "published": "2026-11-05",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "CNIL plenary session agenda - routine administrative meeting notice without compliance impact.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "b04c239b5b6c",
-      "title": "Rejeu de session : ces outils qui enregistrent votre activité en ligne",
-      "summary": "Lorsque vous naviguez sur Internet ou que vous utilisez une application sur votre téléphone, vos actions peuvent être enregistrées par ce que l’on appelle des outils de rejeu de session. À quoi servent-ils et quels sont vos droits&amp;nbsp;?",
-      "url": "https://www.cnil.fr/fr/rejeu-de-session-vos-droits",
-      "published": "2026-11-05",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "CNIL explains session replay tools and user rights - consumer awareness on online tracking practices.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "low"
-    },
-    {
-      "id": "7f216d22de13",
-      "title": "Outils de rejeu de session : la CNIL publie sa recommandation pour guider les acteurs",
-      "summary": "La CNIL publie une recommandation relative aux outils de rejeu de session permettant le suivi et l'analyse du comportement en ligne des utilisateurs. L’objectif est d’aider les acteurs qui conçoivent ces outils et ceux qui les utilisent dans leur mise en conformité.",
-      "url": "https://www.cnil.fr/fr/rejeu-de-session-recommandation",
-      "published": "2026-11-05",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "CNIL publishes recommendation on session replay tools for compliance guidance to organizations.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "medium"
-    },
-    {
-      "id": "e81c43d32cfb",
-      "title": "Privacy for Kids : le CEPD lance une plateforme dédiée à la vie privée des enfants",
-      "summary": "Le Comité européen de la protection des données (CEPD), en lien avec différentes autorités de protection de données, dont la CNIL, lance sa plateforme Privacy for kids dédiée à l’éducation au numérique.",
-      "url": "https://www.cnil.fr/fr/cepd-privacy-for-kids",
-      "published": "2026-11-04",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "EDPB launches Privacy for Kids platform for digital privacy education - educational initiative.",
-      "regulation_ids": [
-        "GDPR"
-      ],
-      "priority": "low"
-    },
-    {
-      "id": "aa724a9a8e5d",
-      "title": "Artificial intelligence and cyber intrusion",
-      "summary": "An NCSC assessment that examines current AI-enabled threat trends and projections of the threat landscape to 2028.",
-      "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
-      "published": "2026-11-03",
-      "source": "NCSC",
-      "source_url": "https://www.ncsc.gov.uk",
-      "categories": [
-        "cybersecurity"
-      ],
-      "jurisdictions": [
-        "uk"
-      ],
-      "ai_summary": "NCSC assessment on AI-enabled cyber threats through 2028 - threat analysis research.",
-      "regulation_ids": [],
-      "priority": "low"
-    },
-    {
-      "id": "0384185b75b3",
-      "title": "Demands for disguised remuneration scheme loan repayments",
-      "summary": "We have seen demands being made for people to repay loans, or purported loans, provided as part of disguised remuneration schemes. Disguised remuneration schemes saw people – often contractors, consultants and agency workers – paid for their work through loans instead of regular …",
-      "url": "https://www.fca.org.uk/news/statements/demands-disguised-remuneration-scheme-loan-repayments",
-      "published": "2026-11-02",
-      "source": "FCA",
-      "source_url": "https://www.fca.org.uk",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "uk"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "5dc6e8846918",
-      "title": "FCA publishes terms of reference for independent review concerning Mr Andriesz",
-      "summary": "We have published the terms of reference for the review into our handling of interactions with Mr Simon Andriesz, a whistleblower who made protected disclosures to the FCA. We shared our condolences following Mr Andriesz's tragic death and our thoughts remain with his family and …",
-      "url": "https://www.fca.org.uk/news/statements/fca-publishes-terms-reference-independent-review-concerning-mr-andriesz",
-      "published": "2026-11-02",
-      "source": "FCA",
-      "source_url": "https://www.fca.org.uk",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "uk"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "40ab437f0dc7",
-      "title": "Brits nearly twice as likely to spot pressure tactics in horror films as investment red flags",
-      "summary": "Investors are almost twice as likely to recognise pressure tactics in a horror film as they are when those tactics are used to promote an investment opportunity, new FCA data suggests. A survey of UK 18 to 40-year-olds who own or are considering investments found 65% spotted ‘thi…",
-      "url": "https://www.fca.org.uk/news/press-releases/brits-nearly-twice-likely-spot-pressure-tactics-horror-films-investment-red-flags",
-      "published": "2026-11-02",
-      "source": "FCA",
-      "source_url": "https://www.fca.org.uk",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "uk"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "b945a18a65a7",
-      "title": "FCA encourages former Verus Financial Services Limited customers to check if they can claim with FSCS",
-      "summary": "Compensation may be available to former Verus customers through the Financial Services Compensation Scheme (FSCS), subject to assessment. If you were a customer of Verus Financial Services Limited, you can now check to see if you can claim for compensation on the FSCS website. Th…",
-      "url": "https://www.fca.org.uk/news/news-stories/fca-encourages-former-verus-financial-services-limited-customers-check-if-they-can-claim-fscs",
-      "published": "2026-11-02",
-      "source": "FCA",
-      "source_url": "https://www.fca.org.uk",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "uk"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "bca2bf16715f",
-      "title": "What does 'fair value' look like in practice? Three years into the Consumer Duty, here’s what we’ve learned.",
-      "summary": "Fair value is a simple yet important principle at the heart of the Consumer Duty: the price customers pay should be reasonable, relative to the benefits they get. But applying that principle in practice requires judgement.Three years into the Consumer Duty, we’re seeing clear dif…",
-      "url": "https://www.fca.org.uk/news/blogs/fair-value-look-practice-three-years-consumer-duty",
-      "published": "2026-11-02",
-      "source": "FCA",
-      "source_url": "https://www.fca.org.uk",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "uk"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "dbe2801184e0",
-      "title": "FCA stops HTX's crypto promotions",
-      "summary": "The FCA has secured High Court undertakings to ensure that HTX (formerly Huobi), a global crypto exchange, will not knowingly promote cryptoasset services unlawfully to UK consumers. The FCA took legal action against HTX in October 2025 for breaking UK financial promotion rules. …",
-      "url": "https://www.fca.org.uk/news/press-releases/fca-stops-htxs-crypto-promotions",
-      "published": "2026-11-02",
-      "source": "FCA",
-      "source_url": "https://www.fca.org.uk",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "uk"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "b8cf476423a9",
-      "title": "Bullseye Financial Ltd enters administration",
-      "summary": "On 23 October 2026, Bullseye Financial Ltd (Bullseye Financial) entered administration. Robert Young of Azets Holdings Limited and Matthew Haw of RSM UK Restructuring Advisory LLP were appointed as joint administrators. The joint administrators are responsible for managing the af…",
-      "url": "https://www.fca.org.uk/news/news-stories/bullseye-financial-ltd-enters-administration",
-      "published": "2026-11-02",
-      "source": "FCA",
-      "source_url": "https://www.fca.org.uk",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "uk"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "c2ce9c8e7525",
-      "title": "EBA E-mail alert 29 October, 2026",
-      "summary": "EBA E-mail alert 29 October, 2026 Date 29/10/2026 Anonymous (not verified) Thu, 10/29/2026 - 17:00 News &amp; Press The EBA advises on targeted simplifications to Taxonomy disclosures",
-      "url": "https://www.eba.europa.eu/node/20143",
-      "published": "2026-10-29",
-      "source": "EBA",
-      "source_url": "https://www.eba.europa.eu",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "1fb831fb8c32",
-      "title": "Cookies et application mobile : sanctions de 7 millions d’euros à l’encontre des sociétés FNAC DARTY PARTICIPATIONS ET SERVICES et FNAC DIRECT",
-      "summary": "Le 22 octobre 2026, la CNIL a sanctionné les sociétés FNAC DARTY PARTICIPATIONS ET SERVICES et FNAC DIRECT d’une amende de 7&amp;nbsp;millions d’euros pour non-respect des règles applicables en matière de traceurs (cookies).",
-      "url": "https://www.cnil.fr/fr/sanction-cookies-app-fnac",
-      "published": "2026-10-29",
-      "source": "CNIL",
-      "source_url": "https://www.cnil.fr",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "678d18e50ae5",
-      "title": "Handhavingsbeleid AP gepubliceerd",
-      "summary": "De Autoriteit Persoonsgegevens (AP) heeft het handhavingsbeleid openbaar gemaakt. Dit beleid gaat over de inzet van handhavingsinstrumenten als organisaties zich niet aan de privacyregels houden.&nbsp;",
-      "url": "https://autoriteitpersoonsgegevens.nl/actueel/handhavingsbeleid-ap-gepubliceerd",
-      "published": "2026-10-29",
-      "source": "AP-NL",
-      "source_url": "https://autoriteitpersoonsgegevens.nl",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "847f46496bed",
-      "title": "AP informeert incassobureaus over verantwoorde inzet AI",
-      "summary": "Incassobureaus gebruiken steeds vaker algoritmes en AI, zo blijkt uit een steekproef van de Autoriteit Persoonsgegevens (AP) onder 29 bureaus. Het werk gaat hierdoor sneller, maar het leidt ook tot risico’s op onjuiste beslissingen, discriminatie en ongelijke behandeling. Om verk…",
-      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-informeert-incassobureaus-over-verantwoorde-inzet-ai",
-      "published": "2026-10-29",
-      "source": "AP-NL",
-      "source_url": "https://autoriteitpersoonsgegevens.nl",
-      "categories": [
-        "data_privacy"
-      ],
-      "jurisdictions": [
-        "eu"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "7813c5abda71",
-      "title": "Defence SMEs need banking services that work",
-      "summary": "The UK's most innovative businesses often start small.Before they can develop new technologies, win contracts or expand into new markets, they need access to banking services to help them operate, invest and grow.Access to financial services can be easy to take for granted. When …",
-      "url": "https://www.fca.org.uk/news/blogs/defence-smes-need-banking-services-work",
-      "published": "2026-10-26",
-      "source": "FCA",
-      "source_url": "https://www.fca.org.uk",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "uk"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "70f11380a0b1",
-      "title": "Chandler King (City) Limited enters creditors’ voluntary liquidation",
-      "summary": "On 17 September 2026, Chandler King (City) Limited (Chandler King) went into creditors’ voluntary liquidation. Grace Jones and Karyn Jones of Parker Andrews were appointed as joint liquidators. Chandler King, an FCA-authorised firm, was an independent financial adviser which advi…",
-      "url": "https://www.fca.org.uk/news/news-stories/chandler-king-enters-creditors-voluntary-liquidation",
-      "published": "2026-10-26",
-      "source": "FCA",
-      "source_url": "https://www.fca.org.uk",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "uk"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "8b2caa9f79d8",
-      "title": "FCA calls on private market firms to manage conflicts of interest in line with rapid growth",
-      "summary": "Private market firms vary in how well they identify and manage conflicts of interest, according to an FCA review. Private markets refer to investments in assets, companies, or debt not listed or traded on public exchanges. They’ve grown significantly in recent years, and the UK i…",
-      "url": "https://www.fca.org.uk/news/press-releases/fca-calls-private-market-firms-manage-conflicts-interest-line-rapid-growth",
-      "published": "2026-10-26",
-      "source": "FCA",
-      "source_url": "https://www.fca.org.uk",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "uk"
-      ],
-      "ai_summary": "",
-      "regulation_ids": [],
-      "priority": "medium"
-    },
-    {
-      "id": "9765da0a2ea5",
-      "title": "Beyond borders: Regulating the risks we share",
-      "summary": "Speech by Ashley Alder, FCA Chair, at the Michael D. Gill Lecture on International Financial Regulatory Understanding and Cooperation. I wasn’t fortunate enough to work as closely with Mike as many of you in this room.But I knew him well enough during my time with the IOSCO board…",
-      "url": "https://www.fca.org.uk/news/speeches/beyond-borders-regulating-risks-we-share",
-      "published": "2026-10-26",
-      "source": "FCA",
-      "source_url": "https://www.fca.org.uk",
-      "categories": [
-        "finance"
-      ],
-      "jurisdictions": [
-        "uk"
-      ],
-      "ai_summary": "",
       "regulation_ids": [],
       "priority": "medium"
     }
